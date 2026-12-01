@@ -19,11 +19,13 @@ import { supervisorApproval } from './return.mjs';
 import {
   addToTicket,
   catalogMatches,
+  catalogTypes,
   discountedLines,
   freeSellers,
   itemFromLookup,
   MAX_SELLERS,
   needsDiscountApproval,
+  productCardLabel,
   removeLine,
   saleLineTotal,
   saleRequest,
@@ -573,7 +575,7 @@ export default {
                     'span',
                     { class: 'product-info' },
                     h('strong', {}, product.name),
-                    h('small', {}, `${product.type} · Tallas ${variants.map(v => v.sizeCode ?? 'única').join(', ')}`),
+                    h('small', {}, productCardLabel(product, variants)),
                     h('strong', { class: 'num' }, formatMoney(Math.min(...variants.map(v => v.unitPriceMinor)))),
                     h(
                       'span',
@@ -596,7 +598,7 @@ export default {
           replace(
             typeFilter,
             h('option', { value: '' }, 'Todos los tipos'),
-            [...new Set(catalog.map(p => p.type))].sort().map(type => h('option', { value: type }, type)),
+            catalogTypes(catalog).map(type => h('option', { value: type }, type)),
           );
           replace(
             sizeFilter,

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-12-01T03:13:07.860175+00:00",
+  "event": "git-checkpoint",
+  "branch": "Tony",
+  "validation": "NOT_RUN_BY_HOOK",
+  "files": [
+    {
+      "path": "README.md",
+      "change": "M",
+      "git_blob": "b0bfa0ebd314f6506b85791a78b6e26aeb71c58d"
+    },
+    {
+      "path": "docs/PROJECT-STATUS.md",
+      "change": "M",
+      "git_blob": "ca174fa8c34e4f3964cea841d16db0b8f677c8eb"
+    },
+    {
+      "path": "docs/local-run-20261130/README.md",
+      "change": "A",
+      "git_blob": "558db0c05616b596d7b1f6c82f955e3af67df02c"
+    },
+    {
+      "path": "run.py",
+      "change": "A",
+      "git_blob": "f5247cd4a5686530ff1cb1e4c9b042c4a6d1d669"
+    },
+    {
+      "path": "savia/web/screens/sale-logic.mjs",
+      "change": "M",
+      "git_blob": "2a4ab864292ee98d486671d154433d7923987746"
+    },
+    {
+      "path": "savia/web/screens/sale.mjs",
+      "change": "M",
+      "git_blob": "0e2555baa33edfdc3f65cb6b41d78e666bfa3ce1"
+    },
+    {
+      "path": "savia/web/tests/product-type-label.test.mjs",
+      "change": "A",
+      "git_blob": "b5cb3467c88dc83f96bc57e899fcc1e48a5e4ebf"
+    }
+  ],
+  "meaning": "Recorded bytes, not product acceptance. See status and attached evidence."
+}

@@ -103,3 +103,10 @@ export const catalogMatches = (product, { type = '', size = '', query = '' } = {
               .toLowerCase(),
           )),
   );
+/** Card subtitle: type (when the product has one) and its sizes. */
+export const productCardLabel = (product, variants) => {
+  const sizes = `Tallas ${variants.map(v => v.sizeCode ?? 'única').join(', ')}`;
+  return product.type ? `${product.type} · ${sizes}` : sizes;
+};
+/** Distinct product types for the filter; products without a type are left out. */
+export const catalogTypes = catalog => [...new Set(catalog.map(p => p.type).filter(Boolean))].sort();

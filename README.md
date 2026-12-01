@@ -61,7 +61,17 @@ La recuperacion historica permanece en 777/778 medios; el JPEG ausente no se inv
 
 ## Ejecutar localmente
 
-Con Python 3, desde la raiz del checkout:
+Todo lo que funciona sin base de datos, con un solo comando (solo Python 3.10+):
+
+```sh
+python run.py
+```
+
+Abre <http://127.0.0.1:8080/>: enlaces a la tienda (puerto 8000), la app del personal SAVIA con datos inventados (8876) y las etiquetas.
+La app real de SAVIA y su API necesitan .NET 10 y SQL Server en Docker ([savia/README.md](savia/README.md)); `run.py` no los inicia.
+`python run.py --no-build` reutiliza la compilación anterior.
+
+Solo la tienda, con Python 3, desde la raiz del checkout:
 
 ```sh
 python prepare.py

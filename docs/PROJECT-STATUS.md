@@ -6,6 +6,8 @@ El estado vigente, fila por fila, está en el [programa de producción](producti
 El hub de SAVIA v2 corre en Azure con migraciones hasta V061; ninguna sucursal está conectada; la tienda pública sigue en modo demo.
 Producción sigue NO-GO hasta cerrar las filas abiertas de ese programa.
 
+2026-11-30: `python run.py` levanta tienda, app del personal con datos inventados y etiquetas; ver [ejecución local](local-run-20261130/README.md).
+
 ## Corte anterior: 2026-11-16
 
 **SAVIA v2 sigue en construcción. Producción NO-GO.** El código actual vive en `savia/`.
