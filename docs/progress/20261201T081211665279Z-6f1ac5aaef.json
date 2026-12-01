@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-12-01T08:12:11.665279+00:00",
+  "event": "git-checkpoint",
+  "branch": "Tony",
+  "validation": "NOT_RUN_BY_HOOK",
+  "files": [
+    {
+      "path": "docs/PROJECT-STATUS.md",
+      "change": "M",
+      "git_blob": "be730c678bf52ba875e8b37bd7560a3bcad84d5d"
+    },
+    {
+      "path": "docs/mobile-native-20261201/README.md",
+      "change": "A",
+      "git_blob": "21f18dc251a306892d99b23574ae94043a150fcd"
+    },
+    {
+      "path": "docs/mobile-native-20261201/after.json",
+      "change": "A",
+      "git_blob": "7cab6a4309f82cbb5b99cce454fbc8c3982146ef"
+    },
+    {
+      "path": "docs/mobile-native-20261201/before.json",
+      "change": "A",
+      "git_blob": "e0a8a749d51d47e3752208678be8211b111ff1e6"
+    },
+    {
+      "path": "docs/mobile-native-20261201/ui-audit.js",
+      "change": "A",
+      "git_blob": "402f78c546d8c62a8887562db5d94545179635a4"
+    },
+    {
+      "path": "savia/web/app.css",
+      "change": "M",
+      "git_blob": "6bb60584fa30d5de45eb10d029e455aa1bf3061f"
+    },
+    {
+      "path": "savia/web/etiqueta/index.html",
+      "change": "M",
+      "git_blob": "8892d78287444f989145cf6bcd3b9592bd6af448"
+    },
+    {
+      "path": "savia/web/index.html",
+      "change": "M",
+      "git_blob": "7a86a3fab94306672b542cf75254a1618d83d53a"
+    },
+    {
+      "path": "savia/web/tests/mobile-native.test.mjs",
+      "change": "A",
+      "git_blob": "13ddbf5f1aa85c3cb288f5babd371fea7532e779"
+    }
+  ],
+  "meaning": "Recorded bytes, not product acceptance. See status and attached evidence."
+}

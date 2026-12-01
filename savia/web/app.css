@@ -27,16 +27,22 @@
 }
 * { box-sizing: border-box }
 html, body { overflow-x: hidden }
-body { margin: 0; color: var(--ink); background: var(--canvas) }
+/* Touch tablet: no grey tap flash, no text inflation, no pull-to-refresh in the middle of a sale. */
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overscroll-behavior: none }
+body { margin: 0; color: var(--ink); background: var(--canvas); overscroll-behavior: none }
 button,input,select,textarea { font: inherit; color: inherit }
 button,input,select,textarea { min-height: 44px; border: 1px solid var(--control-line); border-radius: 8px; background: var(--surface) }
-button { padding: 8px 14px; cursor: pointer; font-weight: 650 }
+button { padding: 8px 14px; cursor: pointer; font-weight: 650; touch-action: manipulation; -webkit-user-select: none; user-select: none; transition: transform 120ms ease-out }
+summary { min-height: 44px; padding-block: 10px; cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none }
 button:disabled { opacity: .58; cursor: default }
-button:not(:disabled):hover { box-shadow: inset 0 0 0 1px var(--accent) }
+button:not(:disabled):active { transform: scale(0.97) }
+@media (hover: hover) and (pointer: fine) {
+  button:not(:disabled):hover { box-shadow: inset 0 0 0 1px var(--accent) }
+}
 button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible {
   outline: 3px solid var(--accent); outline-offset: 2px
 }
-input,select,textarea { padding: 8px 10px; max-width: 100% }
+input,select,textarea { padding: 8px 10px; max-width: 100%; font-size: max(16px, 1em) }
 .primary,[aria-current=page] { background: var(--primary); color: var(--on-primary); border-color: var(--primary) }
 .primary.big { min-height: 64px; font-size: 1.2rem; width: 100% }
 a { color: var(--primary) }
@@ -49,12 +55,12 @@ small,.muted { color: var(--muted) }
 .sr { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap }
 
 /* shell */
-.shell { display: grid; grid-template-columns: 156px minmax(0,1fr); min-height: 100vh }
+.shell { display: grid; grid-template-columns: 156px minmax(0,1fr); min-height: 100vh; min-height: 100dvh }
 .rail { padding: 18px 10px; border-right: 1px solid var(--line); background: var(--surface) }
 .brand { font-size: 1.52rem; letter-spacing: .10em; color: var(--primary); font-weight: 850; margin: 0 6px 20px }
 .rail nav { display: grid; gap: 6px }
 .rail nav a { display: flex; align-items: center; min-height: 48px; padding: 8px 12px; border-radius: 8px; text-decoration: none; color: var(--ink); font-weight: 650; border: 1px solid transparent }
-.rail nav a:hover { border-color: var(--line) }
+@media (hover: hover) and (pointer: fine) { .rail nav a:hover { border-color: var(--line) } }
 .rail nav a[aria-current=page] { color: var(--on-primary); border-color: var(--primary) }
 .workspace { min-width: 0 }
 .top { background: var(--surface); padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); flex-wrap: wrap }
@@ -111,7 +117,7 @@ small,.muted { color: var(--muted) }
 @keyframes flash { from { background: var(--secondary) } to { background: transparent } }
 
 /* sale */
-.sale { display: grid; grid-template-columns: minmax(0,1.18fr) minmax(320px,1fr); align-items: start; min-height: calc(100vh - 140px) }
+.sale { display: grid; grid-template-columns: minmax(0,1.18fr) minmax(320px,1fr); align-items: start; min-height: calc(100vh - 140px); min-height: calc(100dvh - 140px) }
 .catalog,.ticket { padding: 16px; min-width: 0 }
 .catalog > input,.catalog .scan-field input { width: 100% }
 .cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin-top: 10px }
@@ -168,6 +174,7 @@ dialog::backdrop { background: #12231cb3 }
 }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { animation: none !important; transition: none !important }
+  button:active { transform: none }
 }
 
 /* New screens keep the approved tablet's rows, panels, and existing tokens. */
@@ -218,7 +225,7 @@ dialog::backdrop { background: #12231cb3 }
 
 /* SAVIA 08 tablet: catalog and ticket have independent scroll areas. */
 @media screen and (min-width: 761px) {
-  .shell { height:100vh; overflow:hidden }
+  .shell { height:100vh; height:100dvh; overflow:hidden }
   .workspace { min-height:0; display:flex; flex-direction:column }
   #screen { flex:1; min-height:0; overflow:auto }
   .sale { height:100%; min-height:0; grid-template-columns:minmax(0,1.18fr) minmax(350px,1fr) }
@@ -233,10 +240,10 @@ dialog::backdrop { background: #12231cb3 }
 .product:disabled { opacity:.72 }
 .product .stock-available { color:var(--primary); font-weight:650 }
 .line-discount { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:.8rem }
-.line-discount input,.ticket-discount input { width:72px; min-height:36px }
+.line-discount input,.ticket-discount input { width:72px; min-height:44px }
 .ticket-discount { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:.85rem }
 .ticket-actions { gap:4px }
-.ticket-actions button { font-size:.78rem; padding:4px 7px; min-height:36px }
+.ticket-actions button { font-size:.78rem; padding:4px 7px; min-height:44px }
 .sizes { display:grid; gap:8px }
 .sizes button { text-align:left }
 #palette-picker { background:var(--canvas); border:1px solid var(--line); padding:12px; border-radius:8px }
@@ -284,12 +291,12 @@ dialog::backdrop { background: #12231cb3 }
 #price-list .actions { flex-wrap:wrap; }
 #price-list label { min-width:0; max-width:100%; }
 #price-list input { width:160px; max-width:100%; }
-.rail { max-height:100vh; position:sticky; top:0; overflow-y:auto; }
+.rail { max-height:100vh; max-height:100dvh; position:sticky; top:0; overflow-y:auto; }
 
 /* Native disclosure keeps work groups operable with touch and keyboard. */
 .nav-group { min-width: 0; max-width: 100% }
 .nav-group > summary { min-height: 48px; padding: 12px 8px; border: 1px solid transparent; border-radius: 8px; cursor: pointer; font-weight: 650; overflow-wrap: anywhere }
-.nav-group > summary:hover { border-color: var(--line) }
+@media (hover: hover) and (pointer: fine) { .nav-group > summary:hover { border-color: var(--line) } }
 .nav-group[data-active="true"] > summary { background: var(--secondary); color: var(--primary) }
 .nav-group-links { display: grid; gap: 4px; padding-left: 8px; border-left: 2px solid var(--line) }
 .rail nav a { overflow-wrap: anywhere; min-width: 0 }
