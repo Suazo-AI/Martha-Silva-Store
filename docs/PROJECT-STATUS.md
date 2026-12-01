@@ -7,7 +7,7 @@ El hub de SAVIA v2 corre en Azure con migraciones hasta V061; ninguna sucursal e
 Producción sigue NO-GO hasta cerrar las filas abiertas de ese programa.
 
 2026-11-30: `python run.py` levanta tienda, app del personal con datos inventados y etiquetas; ver [ejecución local](local-run-20261130/README.md).
-2026-12-01: SAVIA en tablet táctil sin hover pegajoso, destello, zoom de iOS ni controles menores de 44px; ver [mobile-native](mobile-native-20261201/README.md).
+2026-12-01: SAVIA declara las reglas táctiles de mobile-native (hover, destello, zoom de iOS, 44px), medidas en Chromium; falta probar en una tablet real; ver [mobile-native](mobile-native-20261201/README.md).
 
 ## Corte anterior: 2026-11-16
 

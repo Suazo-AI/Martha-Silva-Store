@@ -33,6 +33,7 @@ body { margin: 0; color: var(--ink); background: var(--canvas); overscroll-behav
 button,input,select,textarea { font: inherit; color: inherit }
 button,input,select,textarea { min-height: 44px; border: 1px solid var(--control-line); border-radius: 8px; background: var(--surface) }
 button { padding: 8px 14px; cursor: pointer; font-weight: 650; touch-action: manipulation; -webkit-user-select: none; user-select: none; transition: transform 120ms ease-out }
+a { touch-action: manipulation }
 summary { min-height: 44px; padding-block: 10px; cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none }
 button:disabled { opacity: .58; cursor: default }
 button:not(:disabled):active { transform: scale(0.97) }
@@ -174,7 +175,7 @@ dialog::backdrop { background: #12231cb3 }
 }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { animation: none !important; transition: none !important }
-  button:active { transform: none }
+  button:not(:disabled):active { transform: none }
 }
 
 /* New screens keep the approved tablet's rows, panels, and existing tokens. */

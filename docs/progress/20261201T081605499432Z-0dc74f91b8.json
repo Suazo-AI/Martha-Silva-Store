@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-12-01T08:16:05.499432+00:00",
+  "event": "git-checkpoint",
+  "branch": "Tony",
+  "validation": "NOT_RUN_BY_HOOK",
+  "files": [
+    {
+      "path": "docs/PROJECT-STATUS.md",
+      "change": "M",
+      "git_blob": "d55bc9287de58f4c24b89eb4f41f427101543557"
+    },
+    {
+      "path": "docs/mobile-native-20261201/README.md",
+      "change": "M",
+      "git_blob": "bf79aa70b090971f8a54d950999ec065a66b0601"
+    },
+    {
+      "path": "docs/mobile-native-20261201/after.json",
+      "change": "M",
+      "git_blob": "41eaf45fed84e6edc64fc14ca92e8d06e5a92903"
+    },
+    {
+      "path": "savia/web/app.css",
+      "change": "M",
+      "git_blob": "b39a3426d9c469f2052f2670418465e543cd9934"
+    },
+    {
+      "path": "savia/web/tests/mobile-native.test.mjs",
+      "change": "M",
+      "git_blob": "c849b795fa347fa34d998cc7b1778fa141a9c0e8"
+    }
+  ],
+  "meaning": "Recorded bytes, not product acceptance. See status and attached evidence."
+}

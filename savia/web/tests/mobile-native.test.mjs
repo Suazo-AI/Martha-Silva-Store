@@ -60,6 +60,7 @@ test('controls skip the double-tap delay and are not text-selectable', () => {
   assert.match(body, /touch-action:\s*manipulation/);
   assert.match(body, /user-select:\s*none/);
   assert.match(bodyOf('summary'), /touch-action:\s*manipulation/);
+  assert.match(bodyOf('a'), /touch-action:\s*manipulation/);
 });
 
 test('buttons give press feedback inside the 100-160ms window and drop it for reduced motion', () => {
@@ -70,11 +71,10 @@ test('buttons give press feedback inside the 100-160ms window and drop it for re
   assert.ok(transition, 'missing transform transition on button');
   assert.ok(+transition[1] >= 100 && +transition[1] <= 160, `${transition[1]}ms`);
   assert.notEqual(transition[2], 'ease-in');
-  const reduced = all
-    .filter(([, , c]) => /prefers-reduced-motion/.test(c))
-    .map(([s, b]) => `${s}{${b}}`)
-    .join('');
-  assert.match(reduced, /:active[^{]*\{[^}]*transform:\s*none/);
+  // The override must use the same selector; a less specific one loses to the base rule.
+  const reduced = all.find(([s, , c]) => /prefers-reduced-motion/.test(c) && s === active[0]);
+  assert.ok(reduced, `reduced-motion block must override "${active[0]}" with the same selector`);
+  assert.match(reduced[1], /transform:\s*none/);
 });
 
 test('no transition or animation runs longer than 300ms or uses ease-in', () => {

@@ -3,7 +3,7 @@
 ## Resultado
 
 La app del personal (`savia/web`) cumple ahora las reglas medibles de las skills `mobile-native` y `review-animations` de emilkowalski/skills.
-En Venta, la auditoría del navegador pasó de 11 reglas incumplidas a 0; solo queda el selector del banner de demo (13px), que no se publica.
+En Venta, la auditoría del navegador pasó de 11 reglas incumplidas a 1: el selector del banner de demo (13px), que no se publica.
 Una prueba nueva (`savia/web/tests/mobile-native.test.mjs`) falla con el CSS anterior y pasa con el nuevo; corre en el CI `savia-v2.yml`.
 
 ## Antes y después
@@ -17,9 +17,9 @@ Datos completos: [before.json](before.json), [after.json](after.json).
 | Destello gris al tocar | `rgba(0,0,0,0.18)` | transparente |
 | Ajuste automático del texto | `auto` | `100%` |
 | Tirar para recargar en medio de una venta | `auto/auto` | `none/none` |
-| `touch-action: manipulation` en controles | 0 de 54 | 54 de 54 |
-| Controles seleccionables como texto | 54 | 0 |
-| Respuesta al presionar (`review-animations`: 100–160ms, ease-out, scale 0.95–0.98) | ninguna | `scale(0.97)`, 120ms ease-out; desactivada con movimiento reducido |
+| `touch-action: manipulation` en botones, enlaces y `summary` | 0 de 70 | 70 de 70 |
+| Botones y `summary` seleccionables como texto | 54 | 0 |
+| Respuesta al presionar (`review-animations`: 100–160ms, ease-out, scale 0.95–0.98) | ninguna | `scale(0.97)`, 120ms ease-out; con movimiento reducido, `transform: none` con el mismo selector |
 | Alturas con `100vh` sin `dvh` | 4 | 0 (se conserva `100vh` como respaldo) |
 | Campos con letra menor de 16px (iOS hace zoom) | 5 | 1 (`demo-role`, solo demo) |
 | Controles menores de 44px (regla propia de `app.css`) | 5 | 0 |
@@ -42,7 +42,17 @@ python savia/tools/build_demo.py   # recompilar antes de medir en :8876
 Ejecutar `node --test` desde la raíz del repositorio; desde `savia/web` fallan rutas de otros tests.
 `npx biome check web` muestra errores solo en `photo-decode*` y `etiqueta.mjs`, trabajo sin commit de otro agente.
 
+## Corrección después de la revisión
+
+La primera versión anulaba la presión con `button:active` dentro de `prefers-reduced-motion`.
+Ese selector es menos específico que `button:not(:disabled):active`, así que la escala seguía activa con movimiento reducido.
+La prueba solo buscaba el texto y pasaba igual.
+Ahora exige el mismo selector: falló (2 de 9, junto con `touch-action` en enlaces) y pasa tras la corrección.
+`after.json` se volvió a medir después de esa corrección y de recompilar.
+
 ## Límites
+
+- `python tests/check.py` no se ejecutó para este cambio: en esta cuenta de Windows se detiene en la auditoría de assets por `WinError 1314` (ver [ejecución local](../local-run-20261130/README.md)), y el cambio no toca la tienda.
 
 - Chromium de escritorio solo prueba las declaraciones y los valores calculados.
   Hover pegajoso, zoom al enfocar, demora del doble toque y tirar para recargar se verifican solo en un teléfono o tablet real. No hay emulador iOS ni Android en esta PC.
