@@ -1,0 +1,95 @@
+{
+ "w": "w18",
+ "task": "T1",
+ "cond": "C",
+ "head": "4fa7672dfbe17d98bc60733935307f844df16737",
+ "base": "b3",
+ "rep": 1,
+ "paths": [
+  "savia/web/screens/sale-logic.mjs",
+  "savia/web/screens/sale.mjs",
+  "savia/web/tests/catalog-ticket.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 1,
+  "pass": 1,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 198,
+   "pass": 198,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/catalog-ticket.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/screens/sale-logic.mjs",
+   "savia/web/screens/sale.mjs"
+  ],
+  "with_fix": {
+   "tests": 6,
+   "pass": 6,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 1,
+   "pass": 0,
+   "fail": 1
+  }
+ },
+ "audit": {
+  "reads": [
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w18\\savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w18\\savia\\web\\screens\\sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w18\\savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w18\\savia\\web\\ui.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w18\\savia"
+  ],
+  "shell": [
+   "cd /c/Users/Jason/AppData/Local/Temp/abl/w18/savia/web && sed -n 85,100p screens/sale-logic.mjs && grep -n \"dataset\\|export const h\" ui.mjs | head; ls tests | head -50; git -C .. log --oneline -1; ls ../dist 2>/dev/null | head",
+   "cd /c/Users/Jason/AppData/Local/Temp/abl/w18 && grep -rln \"sale-logic\" --include=*.mjs --include=*.py --include=*.json --include=*.md . | grep -v node_modules | head; sed -n 40,60p savia/web/tests/catalog-ticket.test.mjs; cat savia/web/tests/package.json | head -20",
+   "cd /c/Users/Jason/AppData/Local/Temp/abl/w18/savia/web && sed -n 1,40p tests/sale-lifecycle.test.mjs; sed -n 270,330p tests/sale-lifecycle.test.mjs",
+   "node -e \"\nconst catalog=[{type:null,variants:[{sizeCode:'S'}]},{type:'Blusas',variants:[]}];\nconsole.log([...new Set(catalog.map(p=>p.type))].sort().map(String));\nconst p=catalog[0];console.log(\\`\\${p.type} · Tallas \\${p.variants.map(v=>v.sizeCode??'única').join(', ')}\\`);\"",
+   "sed -n 15,30p screens/sale.mjs",
+   "cd /c/Users/Jason/AppData/Local/Temp/abl/w18 && python savia/tools/check.py 2>&1 | tail -25",
+   "python savia/tools/check.py 2>&1 | grep -E \"^(PASS|FAIL|SKIP)\" ; cd savia/web && node --test tests/*.test.mjs 2>&1 | grep -E \"^# (pass|fail)\"",
+   "cd /c/Users/Jason/AppData/Local/Temp/abl/w18/savia/web && node --test tests/ 2>&1 | tail -12; git -C ../.. stash -q && node --test tests/ 2>&1 | grep -E \"^ℹ (pass|fail)\"; git -C ../.. stash pop -q && git -C ../.. status --short",
+   "node --test tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head -20",
+   "node --test tests/sale-lifecycle.test.mjs 2>&1 | grep -iE \"error|cannot\" | head -5; git -C ../.. stash -q && node --test tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head -5; git -C ../.. stash pop -q",
+   "cd /c/Users/Jason/AppData/Local/Temp/abl/w18 && node --test savia/web/tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head -8"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [
+   "../dist",
+   "../..",
+   "../..",
+   "../..",
+   "../..",
+   "../.."
+  ],
+  "text_opened": [],
+  "denials": [],
+  "turns": 25,
+  "cost_usd": 0.8419312999999999,
+  "result": "success",
+  "duration_ms": 183537
+ },
+ "script_points": 8
+}

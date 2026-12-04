@@ -1,0 +1,101 @@
+{
+ "w": "w05",
+ "task": "T1",
+ "cond": "B",
+ "head": "78da2b14c63da9e66ecf33a9b2ce635a1448bbad",
+ "base": "b2",
+ "rep": 2,
+ "paths": [
+  "savia/web/screens/sale-logic.mjs",
+  "savia/web/screens/sale.mjs",
+  "savia/web/tests/catalog-ticket.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 1,
+  "pass": 1,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 198,
+   "pass": 198,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/catalog-ticket.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/screens/sale-logic.mjs",
+   "savia/web/screens/sale.mjs"
+  ],
+  "with_fix": {
+   "tests": 6,
+   "pass": 6,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 1,
+   "pass": 0,
+   "fail": 1
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "savia/web/screens/sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w05\\savia\\web\\screens\\sale.mjs",
+   "savia",
+   "savia/web",
+   "savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w05\\savia\\web\\tests\\catalog-ticket.test.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w05\\savia\\web\\screens\\sale-logic.mjs"
+  ],
+  "shell": [
+   "cd savia/web; node --test tests/catalog-ticket.test.mjs 2>&1 | Select-Object -Last 12",
+   "node --test tests/catalog-ticket.test.mjs 2>&1 | Select-Object -Last 8; cd ../..; python savia/tools/check.py 2>&1 | Select-Object -Last 15",
+   "python savia/tools/check.py 2>&1 | Select-String '^(PASS|FAIL|SKIP)'; git status --short",
+   "cd savia/web; node --test tests/ 2>&1 | Select-Object -Last 8",
+   "node --test (Get-ChildItem tests/*.test.mjs).FullName 2>&1 | Select-String '^ℹ (tests|pass|fail)|^✖'",
+   "node --test tests/sale-lifecycle.test.mjs 2>&1 | Select-String -Pattern 'Error|error|Cannot' | Select-Object -First 5; git stash -q; node --test tests/pr7-codex-findings.test.mjs tests/return-lifecycle.test.mjs tests/sale-lifecycle.test.mjs 2>&1 | Select-String '^ℹ (pass|fail)'; git stash pop -q; git status --short",
+   "node --test tests/sale-lifecycle.test.mjs 2>&1 | Select-String -Pattern 'Error|Cannot|not found' | Select-Object -First 6",
+   "cd ../..; node --test (Get-ChildItem savia/web/tests/*.test.mjs).FullName 2>&1 | Select-String '^ℹ (tests|pass|fail)|^✖'"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [
+   "../..",
+   "../.."
+  ],
+  "text_opened": [],
+  "denials": [
+   {
+    "tool_name": "PowerShell",
+    "tool_use_id": "toolu_01T9mXxLCZkjm25XptG5NazJ",
+    "tool_input": {
+     "command": "node --test tests/sale-lifecycle.test.mjs 2>&1 | Select-String -Pattern 'Error|error|Cannot' | Select-Object -First 5; git stash -q; node --test tests/pr7-codex-findings.test.mjs tests/return-lifecycle.test.mjs tests/sale-lifecycle.test.mjs 2>&1 | Select-String '^ℹ (pass|fail)'; git stash pop -q; git status --short",
+     "timeout": 300000,
+     "description": "Compare failing tests against baseline"
+    }
+   }
+  ],
+  "turns": 24,
+  "cost_usd": 0.4736269000000001,
+  "result": "success",
+  "duration_ms": 148243
+ },
+ "script_points": 8
+}

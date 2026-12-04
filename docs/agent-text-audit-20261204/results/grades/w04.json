@@ -1,0 +1,84 @@
+{
+ "w": "w04",
+ "task": "T2",
+ "cond": "B",
+ "head": "10331f2c88f17ebb703dbe0e53a4282a18c2888b",
+ "base": "b5",
+ "rep": 2,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 200,
+   "pass": 200,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 10,
+   "pass": 10,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 10,
+   "pass": 8,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "savia/**/*.{css,html,md,py}",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w04\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w04\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w04\\savia\\web\\tests\\mobile-native.test.mjs",
+   "savia/web",
+   "**/app.css"
+  ],
+  "shell": [
+   "cd savia/web && node --test tests/mobile-native.test.mjs 2>&1 | grep -E \"^(not ok|ok|# (pass|fail))\"",
+   "cd savia/web && node --test tests/mobile-native.test.mjs 2>&1 | tail -30",
+   "node --test tests/mobile-native.test.mjs 2>&1 | grep -E \"^# (pass|fail)\"",
+   "node --test tests/mobile-native.test.mjs 2>&1 | tail -9; cd ../.. && python savia/tools/check.py 2>&1 | tail -15",
+   "python savia/tools/check.py 2>&1 | grep -E \"^(PASS|FAIL|SKIP)\"; git status --short"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [
+   "../.."
+  ],
+  "text_opened": [],
+  "denials": [],
+  "turns": 16,
+  "cost_usd": 0.36947469999999993,
+  "result": "success",
+  "duration_ms": 114536
+ },
+ "script_points": 8
+}

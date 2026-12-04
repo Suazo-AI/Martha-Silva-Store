@@ -11,7 +11,7 @@ Ver [avance actual, pruebas y pendientes](docs/savia-completion-20261116/README.
 La tienda pública, SAVIA v2 y el backend anterior tienen fuentes y pruebas diferentes.
 Los resultados del backend anterior no acreditan automáticamente SAVIA v2.
 
-Entrada para cualquier agente: [AGENT-START](docs/AGENT-START.md).
+Entrada para cualquier agente: [AGENTS](AGENTS.md).
 Estado vigente: [PROJECT-STATUS](docs/PROJECT-STATUS.md).
 Decisiones: [DECISIONS](docs/DECISIONS.md). SQL: [DATABASE](docs/DATABASE.md).
 Validación histórica del 3 de noviembre: [590 backend PASS, 2 NOT RUN; navegador 31/32](docs/testing-20261103/README.md).

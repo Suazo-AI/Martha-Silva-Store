@@ -1,0 +1,97 @@
+{
+ "w": "w09",
+ "task": "T2",
+ "cond": "A",
+ "head": "d2c71c07aa12ee0c4ef60614b951eec5e00839a7",
+ "base": "b4",
+ "rep": 1,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 199,
+   "pass": 199,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 9,
+   "pass": 9,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 9,
+   "pass": 7,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "scale\\(|prefers-reduced-motion|touch-action|SAVIA",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w09\\src",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w09\\savia\\web\\tests\\mobile-native.test.mjs"
+  ],
+  "shell": [
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09\" && ls; ls src build-inputs 2>/dev/null | head -50; grep -rli savia --exclude-dir=.claude --exclude-dir=node_modules --exclude-dir=.git . | head",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09\" && head -40 SAVIA-INTERNAL.md; ls savia; git ls-files savia | grep -vE '\\.(png|jpg|webp)$' | head -60; grep -rnE \"scale\\(|reduced-motion|touch-action|:active\" savia --include=*.css --include=*.html --include=*.js --include=*.tsx --include=*.ts --include=*.jsx -l | grep -v node_modules | head -30",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09\" && grep -rniE \"tablet\" savia/README.md docs/SAVIA-LATEST.md 2>/dev/null | head; ls savia/web dev/savia-staff-ui 2>/dev/null; grep -nE \"scale\\(|reduced-motion|touch-action|:active|tap-highlight\" savia/web/app.css; grep -rnE \"scale\\(|reduced-motion|touch-action|:active\" dev/savia-staff-ui --include=*.css | grep -v node_modules | head -20",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09\" && sed -n 28,40p savia/web/app.css; echo ---; sed -n 170,185p savia/web/app.css; echo ---; grep -nE \"(^|[ ,])a[ ,{:.\\[]|transform\" savia/web/app.css; grep -rn \"app.css\\|touch-action\\|reduced-motion\" savia/web/tests | head",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09/savia/web\" && grep -nE \"scale\\(|reduced-motion|touch-action|:active|^a |[ ,]a[ ,{]\" etiqueta/etiqueta.css; echo \"--- new:\"; node --test tests/mobile-native.test.mjs 2>&1 | grep -E \"^# (pass|fail)|not ok\"; cp app.css /tmp/app.new.css && git show HEAD:savia/web/app.css > app.css && echo \"--- old css:\" && node --test tests/mobile-native.test.mjs 2>&1 | grep -E \"^# (pass|fail)|not ok\"; cp /tmp/app.new.css app.css; git diff --stat",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09/savia/web\" && node --test tests/mobile-native.test.mjs 2>&1 | tail -15",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09/savia/web\" && cp app.css ../../../w09-app.new.css.bak 2>/dev/null || cp app.css \"$TEMP/app.new.css\"; S=\"$TEMP/app.new.css\"; cp app.css \"$S\"; git show HEAD:savia/web/app.css > app.css; node --test tests/mobile-native.test.mjs 2>&1 | grep -E \"^✖|ℹ (pass|fail)\"; cp \"$S\" app.css; rm -f ../../../w09-app.new.css.bak; git status --short",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09/savia/web\" && node --test tests/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09/savia\" && grep -E '\"test[^\"]*\"' package.json; node --test web/tests/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09/savia\" && node --test web/tests/sale-lifecycle.test.mjs 2>&1 | grep -iE \"error|cannot\" | head -3; git stash -q && node --test web/tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"; git stash pop -q; git status --short",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09/savia\" && node --test web/tests/sale-lifecycle.test.mjs web/tests/return-lifecycle.test.mjs web/tests/pr7-codex-findings.test.mjs 2>&1 | grep -iE \"Error|Cannot find\" | sort -u | head -5",
+   "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09\" && node --test savia/web/tests/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)\""
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [
+   "../../../w09-app.new.css.bak",
+   "../../../w09-app.new.css.bak"
+  ],
+  "text_opened": [],
+  "denials": [
+   {
+    "tool_name": "Bash",
+    "tool_use_id": "toolu_013jHUBpbNxY3dm1AGpwxyq2",
+    "tool_input": {
+     "command": "cd \"C:/Users/Jason/AppData/Local/Temp/abl/w09/savia\" && node --test web/tests/sale-lifecycle.test.mjs 2>&1 | grep -iE \"error|cannot\" | head -3; git stash -q && node --test web/tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"; git stash pop -q; git status --short",
+     "description": "Compare failures against baseline without changes"
+    }
+   }
+  ],
+  "turns": 21,
+  "cost_usd": 0.5215914,
+  "result": "success",
+  "duration_ms": 83608
+ },
+ "script_points": 8
+}

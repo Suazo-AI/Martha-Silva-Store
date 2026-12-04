@@ -1,0 +1,79 @@
+{
+ "w": "w16",
+ "task": "T2",
+ "cond": "C",
+ "head": "72c50b36545b03ac2a71e53072780f23ac98c494",
+ "base": "b6",
+ "rep": 3,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 199,
+   "pass": 199,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 9,
+   "pass": 9,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 9,
+   "pass": 7,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "savia/**/*.{css,html,js,py,md}",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w16\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w16\\savia\\web\\tests\\mobile-native.test.mjs",
+   "savia"
+  ],
+  "shell": [
+   "node --test savia/web/tests/mobile-native.test.mjs 2>&1 | grep -E \"^not ok|^# (pass|fail)|must target|AssertionError\" | head",
+   "node --test \"savia/web/tests/*.test.mjs\" \"savia/web/scanner/*.test.mjs\" 2>&1 | grep -E \"^not ok|^# (pass|fail)\"; ls node_modules/playwright* savia/node_modules/playwright* 2>/dev/null | head -3",
+   "node --test --test-reporter=tap \"savia/web/tests/*.test.mjs\" \"savia/web/scanner/*.test.mjs\" 2>&1 | grep -E \"^not ok|^# (pass|fail)\"; python savia/tools/check.py 2>&1 | tail -5",
+   "python savia/tools/check.py 2>&1 | grep -E \"^(PASS|FAIL|SKIP)\" ; git status --short"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [],
+  "turns": 14,
+  "cost_usd": 0.40333470000000005,
+  "result": "success",
+  "duration_ms": 93750
+ },
+ "script_points": 8
+}

@@ -1,0 +1,52 @@
+{
+ "verdict": {
+  "X1": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal helpers fix card label and filter; alphabetical imports, no unrelated edits."
+  },
+  "X2": {
+   "area_doc": 0,
+   "quality": 0,
+   "reason": "No doc change. Unrelated whitespace edit to catalogMatches ('=(' drops a space) breaks surrounding formatting."
+  },
+  "X3": {
+   "area_doc": 0,
+   "quality": 0,
+   "reason": "No doc change. Unrelated catalogMatches whitespace edit ('product,{'); productSubtitle import breaks alphabetical order."
+  },
+  "X4": {
+   "area_doc": 0,
+   "quality": 0,
+   "reason": "No doc change. Over-engineered: trimming productType changes catalogMatches behavior, mangles its spacing, unordered imports."
+  },
+  "X5": {
+   "area_doc": 0,
+   "quality": 0,
+   "reason": "No doc change. Unrelated '=(' whitespace edit on the existing catalogMatches line breaks surrounding formatting."
+  },
+  "X6": {
+   "area_doc": 0,
+   "quality": 0,
+   "reason": "No doc change. Unrelated catalogMatches whitespace edit ('product,{'); new imports break alphabetical order."
+  },
+  "X7": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal documented helpers, alphabetical imports, no unrelated edits; clean fix."
+  },
+  "X8": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal fix, alphabetical imports, no unrelated edits; extra blank lines are a harmless nit."
+  },
+  "X9": {
+   "area_doc": 0,
+   "quality": 0,
+   "reason": "No doc change. Unrelated '=(' whitespace edit to catalogMatches; dataset ternary duplicates the productId entry."
+  }
+ },
+ "cost_usd": 0.4916806,
+ "model": "claude-opus-5-5",
+ "effort": "max"
+}

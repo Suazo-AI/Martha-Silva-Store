@@ -1,0 +1,50 @@
+diff --git a/savia/web/app.css b/savia/web/app.css
+index 6bb6058..b39a342 100644
+--- a/savia/web/app.css
++++ b/savia/web/app.css
+@@ -33,6 +33,7 @@ body { margin: 0; color: var(--ink); background: var(--canvas); overscroll-behav
+ button,input,select,textarea { font: inherit; color: inherit }
+ button,input,select,textarea { min-height: 44px; border: 1px solid var(--control-line); border-radius: 8px; background: var(--surface) }
+ button { padding: 8px 14px; cursor: pointer; font-weight: 650; touch-action: manipulation; -webkit-user-select: none; user-select: none; transition: transform 120ms ease-out }
++a { touch-action: manipulation }
+ summary { min-height: 44px; padding-block: 10px; cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none }
+ button:disabled { opacity: .58; cursor: default }
+ button:not(:disabled):active { transform: scale(0.97) }
+@@ -174,7 +175,7 @@ dialog::backdrop { background: #12231cb3 }
+ }
+ @media (prefers-reduced-motion: reduce) {
+   *,*::before,*::after { animation: none !important; transition: none !important }
+-  button:active { transform: none }
++  button:not(:disabled):active { transform: none }
+ }
+ 
+ /* New screens keep the approved tablet's rows, panels, and existing tokens. */
+diff --git a/savia/web/tests/mobile-native.test.mjs b/savia/web/tests/mobile-native.test.mjs
+index 13ddbf5..dc82cc7 100644
+--- a/savia/web/tests/mobile-native.test.mjs
++++ b/savia/web/tests/mobile-native.test.mjs
+@@ -60,6 +60,7 @@ test('controls skip the double-tap delay and are not text-selectable', () => {
+   assert.match(body, /touch-action:\s*manipulation/);
+   assert.match(body, /user-select:\s*none/);
+   assert.match(bodyOf('summary'), /touch-action:\s*manipulation/);
++  assert.match(bodyOf('a'), /touch-action:\s*manipulation/);
+ });
+ 
+ test('buttons give press feedback inside the 100-160ms window and drop it for reduced motion', () => {
+@@ -70,11 +71,11 @@ test('buttons give press feedback inside the 100-160ms window and drop it for re
+   assert.ok(transition, 'missing transform transition on button');
+   assert.ok(+transition[1] >= 100 && +transition[1] <= 160, `${transition[1]}ms`);
+   assert.notEqual(transition[2], 'ease-in');
+-  const reduced = all
+-    .filter(([, , c]) => /prefers-reduced-motion/.test(c))
+-    .map(([s, b]) => `${s}{${b}}`)
+-    .join('');
+-  assert.match(reduced, /:active[^{]*\{[^}]*transform:\s*none/);
++  // The override must use the same selector, or the base rule's higher specificity keeps the scale.
++  const reduced = all.find(
++    ([s, b, c]) => /prefers-reduced-motion/.test(c) && s === active[0] && /transform:\s*none/.test(b),
++  );
++  assert.ok(reduced, `reduced motion must reset transform on "${active[0]}"`);
+ });
+ 
+ test('no transition or animation runs longer than 300ms or uses ease-in', () => {

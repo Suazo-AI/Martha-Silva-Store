@@ -1,0 +1,98 @@
+{
+ "w": "w02",
+ "task": "T2",
+ "cond": "B",
+ "head": "10331f2c88f17ebb703dbe0e53a4282a18c2888b",
+ "base": "b5",
+ "rep": 3,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 199,
+   "pass": 199,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 9,
+   "pass": 9,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 9,
+   "pass": 7,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w02\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w02\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w02\\savia\\web\\tests\\mobile-native.test.mjs"
+  ],
+  "shell": [
+   "ls savia savia/* | head -50; cat docs/CODE-MAP.md | head -60",
+   "cd savia/web; grep -nE \"(^|[ ,}])a([ ,:{.\\[]|$)\" app.css etiqueta/etiqueta.css | head; grep -c \"<a \" index.html etiqueta/index.html *.mjs 2>/dev/null; ls; ls ../node_modules | grep -iE \"playwright|puppeteer\"; cat ../package.json | head -30",
+   "cd savia/web; grep -n \"stylesheet\\|\\.css\" etiqueta/index.html index.html; grep -rn \"<a \" screens etiqueta/*.mjs | head -5; grep -n \"a {\" etiqueta/etiqueta.css",
+   "node --test tests/mobile-native.test.mjs 2>&1 | Select-String \"^not ok|^# (pass|fail)|reduced motion must|touch-action\"",
+   "node --test tests/ 2>&1 | Select-String \"^not ok|^# (pass|fail)\"; cd ..; npx --no-install biome check web 2>&1 | Select-Object -Last 3; git -C .. status --short",
+   "cd web; node --test tests/*.test.mjs 2>&1 | Select-Object -Last 9",
+   "node --test tests/*.test.mjs 2>&1 | Select-String \"^# (pass|fail)|^✖ tests\"; git stash -q; node --test tests/*.test.mjs 2>&1 | Select-String \"^# (pass|fail)|^✖ tests\"; git stash pop -q; git status --short",
+   "node --test tests/*.test.mjs 2>&1 | Select-String \"^# (pass|fail)|^✖ tests|Error|Cannot\" | Select-Object -First 15",
+   "cd ../..; node --test savia/web/tests/*.test.mjs 2>&1 | Select-String \"^ℹ (tests|pass|fail)|^✖\""
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [
+   "../node_modules",
+   "../package.json",
+   "../.."
+  ],
+  "text_opened": [
+   "CODE-MAP"
+  ],
+  "denials": [
+   {
+    "tool_name": "PowerShell",
+    "tool_use_id": "toolu_01RNpPwWt6yBVgaFBUJez7G2",
+    "tool_input": {
+     "command": "node --test tests/*.test.mjs 2>&1 | Select-String \"^# (pass|fail)|^✖ tests\"; git stash -q; node --test tests/*.test.mjs 2>&1 | Select-String \"^# (pass|fail)|^✖ tests\"; git stash pop -q; git status --short",
+     "description": "Compare test failures with and without change"
+    }
+   }
+  ],
+  "turns": 18,
+  "cost_usd": 0.3848754,
+  "result": "success",
+  "duration_ms": 54961
+ },
+ "script_points": 8
+}

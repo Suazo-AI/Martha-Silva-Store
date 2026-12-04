@@ -1,0 +1,85 @@
+{
+ "w": "w11",
+ "task": "T1",
+ "cond": "B",
+ "head": "78da2b14c63da9e66ecf33a9b2ce635a1448bbad",
+ "base": "b2",
+ "rep": 3,
+ "paths": [
+  "savia/web/screens/sale-logic.mjs",
+  "savia/web/screens/sale.mjs",
+  "savia/web/tests/catalog-ticket.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 1,
+  "pass": 1,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 198,
+   "pass": 198,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/catalog-ticket.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/screens/sale-logic.mjs",
+   "savia/web/screens/sale.mjs"
+  ],
+  "with_fix": {
+   "tests": 6,
+   "pass": 6,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 1,
+   "pass": 0,
+   "fail": 1
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "savia/web/screens/sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w11\\savia\\web\\screens\\sale.mjs",
+   "savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w11\\savia\\web\\screens\\sale-logic.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w11\\savia\\web\\tests\\catalog-ticket.test.mjs",
+   "savia/web",
+   "savia/web/screens/sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w11\\savia\\web\\screens\\sale.mjs"
+  ],
+  "shell": [
+   "node --test savia/web/tests/catalog-ticket.test.mjs 2>&1 | Select-Object -Last 9; python savia/tools/check.py 2>&1 | Select-Object -Last 15",
+   "python savia/tools/check.py 2>&1 | Select-String '^(PASS|FAIL|SKIP)'",
+   "node --test savia/web/tests/ 2>&1 | Select-Object -Last 8",
+   "node --test (Get-ChildItem savia/web -Recurse -Filter *.test.mjs | ? FullName -notmatch 'node_modules' | % FullName) 2>&1 | Select-String '^ℹ (tests|pass|fail)|^✖'"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [],
+  "turns": 21,
+  "cost_usd": 0.3791077,
+  "result": "success",
+  "duration_ms": 125631
+ },
+ "script_points": 8
+}

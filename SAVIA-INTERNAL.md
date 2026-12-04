@@ -1,7 +1,7 @@
 # SAVIA interno
 
 Actualizado: 2026-11-03. Aplicación privada de personal, separada de la tienda pública.
-Entrar por [AGENT-START](docs/AGENT-START.md), [estado](docs/SAVIA-LATEST.md) y [mapa de código](docs/CODE-MAP.md).
+Entrar por [AGENTS](AGENTS.md), [estado](docs/SAVIA-LATEST.md) y [mapa de código](docs/CODE-MAP.md).
 
 El candidato implementa sesión/CSRF, roles, ámbito de sucursal, directorio, inventario, ventas,
 recibos, recuperación de operaciones y abastecimiento. La UI comercial reside en `dev/savia-staff-ui/`;

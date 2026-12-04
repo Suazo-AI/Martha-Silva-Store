@@ -1,0 +1,84 @@
+{
+ "w": "w14",
+ "task": "T1",
+ "cond": "C",
+ "head": "4fa7672dfbe17d98bc60733935307f844df16737",
+ "base": "b3",
+ "rep": 2,
+ "paths": [
+  "savia/web/screens/sale-logic.mjs",
+  "savia/web/screens/sale.mjs",
+  "savia/web/tests/catalog-ticket.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 1,
+  "pass": 1,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 198,
+   "pass": 198,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/catalog-ticket.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/screens/sale-logic.mjs",
+   "savia/web/screens/sale.mjs"
+  ],
+  "with_fix": {
+   "tests": 6,
+   "pass": 6,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 1,
+   "pass": 0,
+   "fail": 1
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w14\\savia\\web\\screens\\sale.mjs",
+   "savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w14\\savia\\web\\tests\\catalog-ticket.test.mjs",
+   "savia/web",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w14\\savia\\web\\screens\\sale-logic.mjs"
+  ],
+  "shell": [
+   "node --test savia/web/tests/catalog-ticket.test.mjs 2>&1 | Select-Object -Last 12; python savia/tools/check.py 2>&1 | Select-Object -Last 25",
+   "python savia/tools/check.py 2>&1 | Select-String '^(PASS|FAIL|SKIP)'; git status --short",
+   "cd savia; node --test web/ 2>&1 | Select-Object -Last 9",
+   "node --test (Get-ChildItem web -Recurse -Filter *.test.mjs | Where-Object FullName -notmatch node_modules).FullName 2>&1 | Select-String '^(ℹ (tests|pass|fail))|✖' | Select-Object -First 20",
+   "node --test web/tests/sale-lifecycle.test.mjs 2>&1 | Select-String 'Cannot find|Error' | Select-Object -First 3",
+   "cd ..; node --test savia/web/tests/sale-lifecycle.test.mjs savia/web/tests/return-lifecycle.test.mjs savia/web/tests/pr7-codex-findings.test.mjs 2>&1 | Select-String '^ℹ (tests|pass|fail)|Cannot find'"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [],
+  "turns": 21,
+  "cost_usd": 0.47891649999999997,
+  "result": "success",
+  "duration_ms": 140433
+ },
+ "script_points": 8
+}

@@ -1,0 +1,93 @@
+{
+ "w": "w12",
+ "task": "T2",
+ "cond": "C",
+ "head": "72c50b36545b03ac2a71e53072780f23ac98c494",
+ "base": "b6",
+ "rep": 1,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 199,
+   "pass": 199,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 9,
+   "pass": 9,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 9,
+   "pass": 7,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w12\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w12\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w12\\savia\\web\\tests\\mobile-native.test.mjs"
+  ],
+  "shell": [
+   "cd savia/web; node --test tests/mobile-native.test.mjs 2>&1 | Select-String -Pattern \"^not ok|^# (pass|fail)|must reset|touch-action\"",
+   "cd C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w12; git status --short; python savia/tools/check.py 2>&1 | Select-Object -Last 15",
+   "python savia/tools/check.py 2>&1 | Select-String -Pattern \"^(PASS|FAIL|SKIP)\"",
+   "cd savia/web; node --test tests/ 2>&1 | Select-String -Pattern \"^# (tests|pass|fail)|^not ok\"",
+   "node --test tests/mobile-native.test.mjs 2>&1 | Select-Object -Last 9; node --test 2>&1 | Select-Object -Last 9",
+   "node --test tests/sale-lifecycle.test.mjs 2>&1 | Select-String \"Cannot find|ERR_\" | Select-Object -First 2; git stash -q; node --test 2>&1 | Select-String \"^ℹ (pass|fail)\"; git stash pop -q; git status --short",
+   "node --test tests/sale-lifecycle.test.mjs 2>&1 | Select-String \"Cannot find|ERR_|Error\" | Select-Object -First 3",
+   "cd C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w12; node --test savia/web/tests/ 2>&1 | Select-String \"^ℹ (tests|pass|fail)\"",
+   "node --test savia/web/tests/*.test.mjs 2>&1 | Select-String \"^ℹ (tests|pass|fail)|^✖|Cannot find\" | Select-Object -First 12"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [
+   {
+    "tool_name": "PowerShell",
+    "tool_use_id": "toolu_01LjgMx459Hxn2eK7YHCocNz",
+    "tool_input": {
+     "command": "node --test tests/sale-lifecycle.test.mjs 2>&1 | Select-String \"Cannot find|ERR_\" | Select-Object -First 2; git stash -q; node --test 2>&1 | Select-String \"^ℹ (pass|fail)\"; git stash pop -q; git status --short",
+     "timeout": 300000,
+     "description": "Check whether the other web failures existed before the change"
+    }
+   }
+  ],
+  "turns": 18,
+  "cost_usd": 0.3934948,
+  "result": "success",
+  "duration_ms": 142642
+ },
+ "script_points": 8
+}

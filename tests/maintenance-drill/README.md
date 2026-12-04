@@ -1,7 +1,7 @@
 # E2: seeded bug drill (preparation only)
 
 No agent has run this drill and no product bug is seeded in this delivery.
-The primary later assigns a fresh agent only `docs/AGENT-START.md` and `docs/MAINTENANCE.md` as entry documents.
+The primary later assigns a fresh agent only `AGENTS.md` and `docs/MAINTENANCE.md` as entry documents.
 The agent must follow their links and inspect the source without the original author.
 
 Use a separate disposable checkout with an explicitly assigned branch and scope.

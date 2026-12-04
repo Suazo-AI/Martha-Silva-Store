@@ -1,7 +1,7 @@
 # SAVIA: estado más reciente
 
 Actualizado: 2026-11-03. Estado general: [PROJECT-STATUS](PROJECT-STATUS.md).
-Continuación: [AGENT-START](AGENT-START.md). Configuración y prueba SQL: [DATABASE](DATABASE.md).
+Continuación: [AGENTS](../AGENTS.md). Configuración y prueba SQL: [DATABASE](DATABASE.md).
 
 La UI actual implementa ingreso, sesión, directorio, consulta de stock, venta y recuperación de recibo.
 El código local probado se incorpora a Tony con [hashes de procedencia](reconciliation-20261103/source-binding.json).

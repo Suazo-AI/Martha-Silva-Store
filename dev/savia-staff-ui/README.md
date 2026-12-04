@@ -37,7 +37,7 @@ node --test dev/savia-staff-ui/*.test.mjs
 ```
 
 Consultar el [toolkit de navegador](../../docs/testing-20261103/README.md) para enfocar N5.
-La [entrada de agentes](../../docs/AGENT-START.md) y [N1–N10](../../docs/delivery-20261031/NEXT-INCREMENT.md)
+La [entrada de agentes](../../AGENTS.md) y [N1–N10](../../docs/delivery-20261031/NEXT-INCREMENT.md)
 definen el siguiente trabajo. No se acredita aceptación visual, Safari/iPhone físico ni despliegue productivo.
 
 ## Recepción de compras existentes (2026-11-05)

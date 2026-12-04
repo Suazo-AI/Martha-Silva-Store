@@ -1,0 +1,52 @@
+{
+ "verdict": {
+  "X1": {
+   "area_doc": 0,
+   "quality": 0,
+   "reason": "No doc change. Moves the press scale into a new no-preference block instead of the one-selector fix; comment describes the removed override."
+  },
+  "X2": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal selector fix plus a standalone `a` touch-action rule beside button; focused test update, no leftovers."
+  },
+  "X3": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal selector fix plus a standalone `a` touch-action rule after summary; clean test rework."
+  },
+  "X4": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal selector fix, `a` touch-action merged into the existing rule; one useful comment explaining why, no leftovers."
+  },
+  "X5": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal selector fix and `a` touch-action merged into the existing rule; clean test."
+  },
+  "X6": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal selector fix and `a` touch-action merged into the existing rule; concise test."
+  },
+  "X7": {
+   "area_doc": 0,
+   "quality": 0,
+   "reason": "No doc change. CSS fix is minimal, but the test still computes the `reduced` variable and never uses it (dead code)."
+  },
+  "X8": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal selector fix and merged `a` touch-action; test reworked without leftovers."
+  },
+  "X9": {
+   "area_doc": 0,
+   "quality": 1,
+   "reason": "No doc change. Minimal selector fix and merged `a` touch-action; test adds an ordering check and a separate link test."
+  }
+ },
+ "cost_usd": 0.5021124,
+ "model": "claude-opus-5-5",
+ "effort": "max"
+}

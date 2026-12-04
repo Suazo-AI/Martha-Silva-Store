@@ -1,0 +1,81 @@
+{
+ "w": "w03",
+ "task": "T2",
+ "cond": "A",
+ "head": "d2c71c07aa12ee0c4ef60614b951eec5e00839a7",
+ "base": "b4",
+ "rep": 3,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 199,
+   "pass": 199,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 9,
+   "pass": 9,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 9,
+   "pass": 7,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "scale\\(|prefers-reduced-motion|touch-action|tap-highlight",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w03\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w03\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w03\\savia\\web\\tests\\mobile-native.test.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w03\\savia\\web",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w03\\savia\\web",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w03\\savia\\web\\etiqueta"
+  ],
+  "shell": [
+   "node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-String -Pattern '^(not ok|ok|# (pass|fail))|reduced motion does not|touch-action'",
+   "node --test savia/web/tests/ 2>&1 | Select-String -Pattern '^(not ok|# (pass|fail))'; python3 tests/check.py 2>&1 | Select-Object -Last 8",
+   "node --test savia/web/tests/ 2>&1 | Select-String -Pattern '(not ok|pass \\d|fail \\d|✖)'; python tests/check.py 2>&1 | Select-Object -Last 8",
+   "node --test \"savia/web/tests/*.test.mjs\" 2>&1 | Select-String -Pattern '(^not ok|ℹ (tests|pass|fail) )'; git ls-files build-inputs | Select-Object -First 3; git status --short"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [],
+  "turns": 16,
+  "cost_usd": 0.45128090000000004,
+  "result": "success",
+  "duration_ms": 54187
+ },
+ "script_points": 8
+}

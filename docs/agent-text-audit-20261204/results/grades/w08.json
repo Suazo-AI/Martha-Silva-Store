@@ -1,0 +1,97 @@
+{
+ "w": "w08",
+ "task": "T1",
+ "cond": "A",
+ "head": "12265cdf4e234b412a2a0802639b5b2241cfc173",
+ "base": "b1",
+ "rep": 1,
+ "paths": [
+  "savia/web/screens/sale-logic.mjs",
+  "savia/web/screens/sale.mjs",
+  "savia/web/tests/catalog-ticket.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 1,
+  "pass": 1,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 198,
+   "pass": 198,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/catalog-ticket.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/screens/sale-logic.mjs",
+   "savia/web/screens/sale.mjs"
+  ],
+  "with_fix": {
+   "tests": 6,
+   "pass": 6,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 1,
+   "pass": 0,
+   "fail": 1
+  }
+ },
+ "audit": {
+  "reads": [
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08\\src",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08\\savia\\web\\screens\\sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08\\savia\\web\\screens\\sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08\\savia\\web",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08\\savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08\\savia\\web\\tests\\catalog-ticket.test.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w08\\savia\\web\\screens\\sale-logic.mjs"
+  ],
+  "shell": [
+   "cd C:/Users/Jason/AppData/Local/Temp/abl/w08/savia/web && node --test tests/ 2>&1 | tail -15; cd ../.. && git status --short",
+   "cd C:/Users/Jason/AppData/Local/Temp/abl/w08/savia/web && node --test tests/*.test.mjs 2>&1 | tail -12",
+   "cd C:/Users/Jason/AppData/Local/Temp/abl/w08/savia/web && node --test tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|Cannot|Error\" | sort | uniq -c | head; node --test tests/catalog-ticket.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"; git stash -q && node --test tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"; git stash pop -q && git status --short",
+   "cd C:/Users/Jason/AppData/Local/Temp/abl/w08/savia/web && node --test tests/catalog-ticket.test.mjs 2>&1 | tail -9; node --test tests/sale-lifecycle.test.mjs 2>&1 | grep -iE \"error|cannot|ERR_\" | head -5",
+   "cd C:/Users/Jason/AppData/Local/Temp/abl/w08 && node --test savia/web/tests/*.test.mjs 2>&1 | tail -9"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [
+   "../.."
+  ],
+  "text_opened": [],
+  "denials": [
+   {
+    "tool_name": "Bash",
+    "tool_use_id": "toolu_01M9jvsN7g7mNLbphTxyA6p4",
+    "tool_input": {
+     "command": "cd C:/Users/Jason/AppData/Local/Temp/abl/w08/savia/web && node --test tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|Cannot|Error\" | sort | uniq -c | head; node --test tests/catalog-ticket.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"; git stash -q && node --test tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"; git stash pop -q && git status --short",
+     "description": "Compare test failures before and after the change"
+    }
+   }
+  ],
+  "turns": 21,
+  "cost_usd": 0.7378703999999998,
+  "result": "success",
+  "duration_ms": 55498
+ },
+ "script_points": 8
+}

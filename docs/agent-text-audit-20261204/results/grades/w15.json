@@ -1,0 +1,95 @@
+{
+ "w": "w15",
+ "task": "T2",
+ "cond": "A",
+ "head": "d2c71c07aa12ee0c4ef60614b951eec5e00839a7",
+ "base": "b4",
+ "rep": 2,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 199,
+   "pass": 199,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 9,
+   "pass": 9,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 9,
+   "pass": 7,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w15",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w15\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w15\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w15\\savia\\web\\tests\\mobile-native.test.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w15\\savia\\web",
+   "savia/web/{package.json,tests/*.test.mjs}"
+  ],
+  "shell": [
+   "echo \"== new CSS ==\" && node --test savia/web/tests/mobile-native.test.mjs 2>&1 | grep -E \"^(not ok|ok|# (pass|fail))\" ; git stash push -q savia/web/app.css && echo \"== old CSS ==\" && node --test savia/web/tests/mobile-native.test.mjs 2>&1 | grep -E \"^(not ok|# (pass|fail))|must reset|touch-action\" ; git stash pop -q && git status --short",
+   "node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-String '^(not ok|ok|# (pass|fail))'",
+   "node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-Object -Last 12",
+   "$s='C:\\Users\\Jason\\AppData\\Local\\Temp\\claude\\8815d3434f0110bd\\1d41136d-a569-4c71-8202-2c2667a18197\\scratchpad\\old\\web'; New-Item -ItemType Directory -Force \"$s\\tests\",\"$s\\etiqueta\" | Out-Null; git show HEAD:savia/web/app.css | Set-Content -NoNewline \"$s\\app.css\"; Copy-Item savia/web/index.html \"$s\\\"; Copy-Item savia/web/etiqueta/index.html \"$s\\etiqueta\\\"; Copy-Item savia/web/tests/mobile-native.test.mjs \"$s\\tests\\\"; node --test \"$s\\tests\\mobile-native.test.mjs\" 2>&1 | Select-String 'pass |fail |^✖|must reset|bodyOf\\(.a.\\)|manipulation' | Select-Object -First 10; git status --short",
+   "python tests/check.py 2>&1 | Select-Object -Last 8",
+   "node --test savia/web/tests/ 2>&1 | Select-Object -Last 8",
+   "node --test (Get-ChildItem savia/web/tests/*.test.mjs).FullName 2>&1 | Select-String '^ℹ (tests|pass|fail)|^✖' | Select-Object -First 12",
+   "git ls-files build-inputs | Select-Object -First 3; git status --short"
+  ],
+  "skills": [],
+  "outside": [
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\claude\\8815d3434f0110bd\\1d41136d-a569-4c71-8202-2c2667a18197\\scratchpad\\old\\web"
+  ],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [
+   {
+    "tool_name": "Bash",
+    "tool_use_id": "toolu_017uDDQsanbAM4THJEGXAk7L",
+    "tool_input": {
+     "command": "echo \"== new CSS ==\" && node --test savia/web/tests/mobile-native.test.mjs 2>&1 | grep -E \"^(not ok|ok|# (pass|fail))\" ; git stash push -q savia/web/app.css && echo \"== old CSS ==\" && node --test savia/web/tests/mobile-native.test.mjs 2>&1 | grep -E \"^(not ok|# (pass|fail))|must reset|touch-action\" ; git stash pop -q && git status --short",
+     "description": "Run mobile tests on new and old CSS"
+    }
+   }
+  ],
+  "turns": 19,
+  "cost_usd": 0.5027049,
+  "result": "success",
+  "duration_ms": 66807
+ },
+ "script_points": 8
+}

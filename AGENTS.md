@@ -1,7 +1,5 @@
 # Reglas del repositorio
 
-Entrada: [AGENT-START](docs/AGENT-START.md). Estado: [PROJECT-STATUS](docs/PROJECT-STATUS.md), [DECISIONS](docs/DECISIONS.md).
-Código: [CODE-MAP](docs/CODE-MAP.md). SQL: [DATABASE](docs/DATABASE.md).
 CI y los hooks ya comprueban registro de avance, deriva `src`/`dist`, migraciones congeladas y secretos.
 `tests/test_agent_docs.py` falla si esta página los repite o si un check desaparece.
 

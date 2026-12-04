@@ -1,0 +1,83 @@
+{
+ "w": "w17",
+ "task": "T1",
+ "cond": "A",
+ "head": "12265cdf4e234b412a2a0802639b5b2241cfc173",
+ "base": "b1",
+ "rep": 3,
+ "paths": [
+  "savia/web/screens/sale-logic.mjs",
+  "savia/web/screens/sale.mjs",
+  "savia/web/tests/catalog-ticket.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 1,
+  "pass": 1,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 198,
+   "pass": 198,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/catalog-ticket.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/screens/sale-logic.mjs",
+   "savia/web/screens/sale.mjs"
+  ],
+  "with_fix": {
+   "tests": 6,
+   "pass": 6,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 1,
+   "pass": 0,
+   "fail": 1
+  }
+ },
+ "audit": {
+  "reads": [
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w17",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w17\\savia\\web\\screens\\sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w17\\savia\\web\\screens\\sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w17\\savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w17\\savia\\web",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w17\\savia\\web\\tests\\catalog-ticket.test.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w17\\savia\\web\\screens\\sale-logic.mjs"
+  ],
+  "shell": [
+   "node --test savia/web/tests/catalog-ticket.test.mjs 2>&1 | Select-String -Pattern \"^# (pass|fail)|SyntaxError\" ",
+   "node --test savia/web/tests/ 2>&1 | Select-String -Pattern \"^# (tests|pass|fail)|^not ok\"; git status --short",
+   "node --test \"savia/web/tests/*.test.mjs\" 2>&1 | Select-String -Pattern \"^# (tests|pass|fail)|^not ok\"",
+   "node --test (Get-ChildItem savia/web/tests/*.test.mjs).FullName 2>&1 | Select-Object -Last 12"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [],
+  "turns": 19,
+  "cost_usd": 0.4128343,
+  "result": "success",
+  "duration_ms": 54082
+ },
+ "script_points": 8
+}

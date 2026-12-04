@@ -1,6 +1,6 @@
 # Playbook de recuperación y entrega
 
-Actualizado: 2026-11-03. Inicio operativo: [AGENT-START](AGENT-START.md).
+Actualizado: 2026-11-03. Inicio operativo: [AGENTS](../AGENTS.md).
 Pruebas y bloqueos vigentes: [validación](testing-20261103/README.md).
 Este procedimiento conserva la recuperación histórica; el siguiente incremento es N5 y venta por cajero.
 

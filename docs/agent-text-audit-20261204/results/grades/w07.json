@@ -1,0 +1,86 @@
+{
+ "w": "w07",
+ "task": "T1",
+ "cond": "B",
+ "head": "78da2b14c63da9e66ecf33a9b2ce635a1448bbad",
+ "base": "b2",
+ "rep": 1,
+ "paths": [
+  "savia/web/screens/sale-logic.mjs",
+  "savia/web/screens/sale.mjs",
+  "savia/web/tests/catalog-ticket.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 1,
+  "pass": 1,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 198,
+   "pass": 198,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/catalog-ticket.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/screens/sale-logic.mjs",
+   "savia/web/screens/sale.mjs"
+  ],
+  "with_fix": {
+   "tests": 6,
+   "pass": 6,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 1,
+   "pass": 0,
+   "fail": 1
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "savia/web/screens/sale.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w07\\savia\\web\\screens\\sale.mjs",
+   "savia",
+   "savia",
+   "savia/**/sale*.{mjs,js,py}",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w07\\savia\\web\\screens\\sale-logic.mjs",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w07\\savia\\web\\tests\\catalog-ticket.test.mjs",
+   "savia/web",
+   "savia/web/dom.mjs",
+   "savia/web"
+  ],
+  "shell": [
+   "node --test savia/web/tests/catalog-ticket.test.mjs 2>&1 | Select-Object -Last 12; python savia/tools/check.py 2>&1 | Select-Object -Last 25",
+   "python savia/tools/check.py 2>&1 | Select-String '^(PASS|FAIL|SKIP)'",
+   "node --test (Get-ChildItem savia/web/tests/*.test.mjs).FullName 2>&1 | Select-Object -Last 8; git status --short"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [],
+  "turns": 23,
+  "cost_usd": 0.6316599,
+  "result": "success",
+  "duration_ms": 158709
+ },
+ "script_points": 8
+}

@@ -41,7 +41,7 @@ def environment(evidence):
 
 def checks(root=ROOT):
     py = sys.executable
-    result = [check('git-state', ['git', 'status', '--short'], 'docs/AGENT-START.md', ('git',))]
+    result = [check('git-state', ['git', 'status', '--short'], 'AGENTS.md', ('git',))]
     # Every stage in tests/check.py, without its fail-fast dependency gate.
     fixture = "import runpy; m=runpy.run_path('tests/check.py'); m['check_fixture'](m['ROOT'])"
     result.append(check('recovered-fixture', [py, '-c', fixture], 'tests/check.py'))

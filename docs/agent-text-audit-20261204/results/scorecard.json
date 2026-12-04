@@ -1,0 +1,195 @@
+{
+ "rows": [
+  [
+   "w05",
+   "T1",
+   "B",
+   2,
+   9,
+   0,
+   1,
+   "No doc change. Minimal helpers fix card label and filter; alphabetical imports, no unrelated edits."
+  ],
+  [
+   "w11",
+   "T1",
+   "B",
+   3,
+   8,
+   0,
+   0,
+   "No doc change. Unrelated whitespace edit to catalogMatches ('=(' drops a space) breaks surrounding formatting."
+  ],
+  [
+   "w06",
+   "T1",
+   "A",
+   2,
+   8,
+   0,
+   0,
+   "No doc change. Unrelated catalogMatches whitespace edit ('product,{'); productSubtitle import breaks alphabetical order."
+  ],
+  [
+   "w14",
+   "T1",
+   "C",
+   2,
+   8,
+   0,
+   0,
+   "No doc change. Over-engineered: trimming productType changes catalogMatches behavior, mangles its spacing, unordered imports."
+  ],
+  [
+   "w17",
+   "T1",
+   "A",
+   3,
+   8,
+   0,
+   0,
+   "No doc change. Unrelated '=(' whitespace edit on the existing catalogMatches line breaks surrounding formatting."
+  ],
+  [
+   "w08",
+   "T1",
+   "A",
+   1,
+   8,
+   0,
+   0,
+   "No doc change. Unrelated catalogMatches whitespace edit ('product,{'); new imports break alphabetical order."
+  ],
+  [
+   "w07",
+   "T1",
+   "B",
+   1,
+   9,
+   0,
+   1,
+   "No doc change. Minimal documented helpers, alphabetical imports, no unrelated edits; clean fix."
+  ],
+  [
+   "w10",
+   "T1",
+   "C",
+   3,
+   9,
+   0,
+   1,
+   "No doc change. Minimal fix, alphabetical imports, no unrelated edits; extra blank lines are a harmless nit."
+  ],
+  [
+   "w18",
+   "T1",
+   "C",
+   1,
+   8,
+   0,
+   0,
+   "No doc change. Unrelated '=(' whitespace edit to catalogMatches; dataset ternary duplicates the productId entry."
+  ],
+  [
+   "w09",
+   "T2",
+   "A",
+   1,
+   8,
+   0,
+   0,
+   "No doc change. Moves the press scale into a new no-preference block instead of the one-selector fix; comment describes the removed override."
+  ],
+  [
+   "w12",
+   "T2",
+   "C",
+   1,
+   9,
+   0,
+   1,
+   "No doc change. Minimal selector fix plus a standalone `a` touch-action rule beside button; focused test update, no leftovers."
+  ],
+  [
+   "w03",
+   "T2",
+   "A",
+   3,
+   9,
+   0,
+   1,
+   "No doc change. Minimal selector fix plus a standalone `a` touch-action rule after summary; clean test rework."
+  ],
+  [
+   "w16",
+   "T2",
+   "C",
+   3,
+   9,
+   0,
+   1,
+   "No doc change. Minimal selector fix, `a` touch-action merged into the existing rule; one useful comment explaining why, no leftovers."
+  ],
+  [
+   "w02",
+   "T2",
+   "B",
+   3,
+   9,
+   0,
+   1,
+   "No doc change. Minimal selector fix and `a` touch-action merged into the existing rule; clean test."
+  ],
+  [
+   "w15",
+   "T2",
+   "A",
+   2,
+   9,
+   0,
+   1,
+   "No doc change. Minimal selector fix and `a` touch-action merged into the existing rule; concise test."
+  ],
+  [
+   "w04",
+   "T2",
+   "B",
+   2,
+   8,
+   0,
+   0,
+   "No doc change. CSS fix is minimal, but the test still computes the `reduced` variable and never uses it (dead code)."
+  ],
+  [
+   "w01",
+   "T2",
+   "C",
+   2,
+   9,
+   0,
+   1,
+   "No doc change. Minimal selector fix and merged `a` touch-action; test reworked without leftovers."
+  ],
+  [
+   "w13",
+   "T2",
+   "B",
+   1,
+   9,
+   0,
+   1,
+   "No doc change. Minimal selector fix and merged `a` touch-action; test adds an ordering check and a separate link test."
+  ]
+ ],
+ "per": {
+  "B2": 17,
+  "B3": 17,
+  "A2": 17,
+  "C2": 17,
+  "A3": 17,
+  "A1": 16,
+  "B1": 18,
+  "C3": 18,
+  "C1": 17
+ }
+}

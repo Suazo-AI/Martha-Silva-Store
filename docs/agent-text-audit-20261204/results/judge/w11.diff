@@ -1,0 +1,83 @@
+diff --git a/savia/web/screens/sale-logic.mjs b/savia/web/screens/sale-logic.mjs
+index ad807ac..2c24bc2 100644
+--- a/savia/web/screens/sale-logic.mjs
++++ b/savia/web/screens/sale-logic.mjs
+@@ -85,7 +85,12 @@ export function alignSellers(lines, ticketSellers, replaced = null) {
+ export const freeSellers = (sellers, ticketSellers, current = null) =>
+   sellers.filter(s => s.sellerId === current || !ticketSellers.includes(s.sellerId));
+ export const needsDiscountApproval = lines => lines.some(l => (l.discountMinor ?? 0) > 0);
+-export const catalogMatches = (product, { type = '', size = '', query = '' } = {}) =>
++/** Distinct product types for the filter; products without a type add no option. */
++export const catalogTypes = catalog => [...new Set(catalog.map(p => p.type).filter(Boolean))].sort();
++/** Card subtitle: "Tipo · Tallas …", or only "Tallas …" when the product has no type. */
++export const productSummary = (product, variants) =>
++  [product.type, `Tallas ${variants.map(v => v.sizeCode ?? 'única').join(', ')}`].filter(Boolean).join(' · ');
++export const catalogMatches =(product, { type = '', size = '', query = '' } = {}) =>
+   (!type || product.type === type) &&
+   product.variants.some(
+     v =>
+diff --git a/savia/web/screens/sale.mjs b/savia/web/screens/sale.mjs
+index 0e12557..6790c4f 100644
+--- a/savia/web/screens/sale.mjs
++++ b/savia/web/screens/sale.mjs
+@@ -19,11 +19,13 @@ import { supervisorApproval } from './return.mjs';
+ import {
+   addToTicket,
+   catalogMatches,
++  catalogTypes,
+   discountedLines,
+   freeSellers,
+   itemFromLookup,
+   MAX_SELLERS,
+   needsDiscountApproval,
++  productSummary,
+   removeLine,
+   saleLineTotal,
+   saleRequest,
+@@ -566,14 +568,14 @@ export default {
+                     type: 'button',
+                     class: 'product',
+                     'aria-label': `${product.name} · ${available > 0 ? `${available} disponibles` : 'Sin existencia en sistema'}`,
+-                    dataset: { product: product.productId, type: product.type },
++                    dataset: { product: product.productId, ...(product.type ? { type: product.type } : {}) },
+                     onclick: () => choose(product),
+                   },
+                   h(
+                     'span',
+                     { class: 'product-info' },
+                     h('strong', {}, product.name),
+-                    h('small', {}, `${product.type} · Tallas ${variants.map(v => v.sizeCode ?? 'única').join(', ')}`),
++                    h('small', {}, productSummary(product, variants)),
+                     h('strong', { class: 'num' }, formatMoney(Math.min(...variants.map(v => v.unitPriceMinor)))),
+                     h(
+                       'span',
+@@ -596,7 +598,7 @@ export default {
+           replace(
+             typeFilter,
+             h('option', { value: '' }, 'Todos los tipos'),
+-            [...new Set(catalog.map(p => p.type))].sort().map(type => h('option', { value: type }, type)),
++            catalogTypes(catalog).map(type => h('option', { value: type }, type)),
+           );
+           replace(
+             sizeFilter,
+diff --git a/savia/web/tests/catalog-ticket.test.mjs b/savia/web/tests/catalog-ticket.test.mjs
+index c135951..5653508 100644
+--- a/savia/web/tests/catalog-ticket.test.mjs
++++ b/savia/web/tests/catalog-ticket.test.mjs
+@@ -22,7 +22,15 @@ test('line discounts reach SQL and lower the tender total', () => {
+   assert.equal(saleRequest({ saleId: 's', tillId: 't', lines, receivedMinor: 107820 }).lines[0].discountMinor, 11980);
+ });
+ 
+-import { catalogMatches, discountedLines, needsDiscountApproval } from '../screens/sale-logic.mjs';
++import { catalogMatches, catalogTypes, discountedLines, needsDiscountApproval, productSummary } from '../screens/sale-logic.mjs';
++
++test('products without a type show no "null" on cards or in the type filter', () => {
++  const typed = { type: 'Blusas', variants: [{ sizeCode: 'S' }, { sizeCode: null }] };
++  const untyped = { type: null, variants: [{ sizeCode: 'M' }] };
++  assert.equal(productSummary(typed, typed.variants), 'Blusas · Tallas S, única');
++  assert.equal(productSummary(untyped, untyped.variants), 'Tallas M');
++  assert.deepEqual(catalogTypes([untyped, typed, { type: undefined }, typed]), ['Blusas']);
++});
+ 
+ test('tax rounds once per full line after discounts, with zero-tax and exempted totals preserved', () => {
+   const taxed = itemFromLookup({ itemId: 'taxed', unitPriceMinor: 1, taxRateBps: 5000 });

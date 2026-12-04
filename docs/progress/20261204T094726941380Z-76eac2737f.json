@@ -1,0 +1,370 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-12-04T09:47:26.941380+00:00",
+  "event": "git-checkpoint",
+  "branch": "Tony",
+  "validation": "NOT_RUN_BY_HOOK",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "change": "M",
+      "git_blob": "23a85a117691aab5a4f9d1020060483e728ddbc5"
+    },
+    {
+      "path": "README.md",
+      "change": "M",
+      "git_blob": "8bd4e8f42119c77ca71453505dd71fb99757d295"
+    },
+    {
+      "path": "SAVIA-INTERNAL.md",
+      "change": "M",
+      "git_blob": "7b27a12ed51a3afcae882341f8518a27968bd974"
+    },
+    {
+      "path": "dev/savia-staff-ui/README.md",
+      "change": "M",
+      "git_blob": "6889d4ca4ee419ba18d003c85001a69945629e4f"
+    },
+    {
+      "path": "docs/AGENT-START.md",
+      "change": "D",
+      "git_blob": null
+    },
+    {
+      "path": "docs/BACKEND-LOT1.md",
+      "change": "M",
+      "git_blob": "642a96249e68f7128f76e823281f13f9508a57ee"
+    },
+    {
+      "path": "docs/BRANCH-CANDIDATE-20261027.md",
+      "change": "M",
+      "git_blob": "4f4f9689de14b28dfc2a2841124821fb506dd3c0"
+    },
+    {
+      "path": "docs/INTERNAL-RUNNER-TESTS-2026-10-25.md",
+      "change": "M",
+      "git_blob": "1a58290d1ffe58ee2b524c74a2019b02196f9077"
+    },
+    {
+      "path": "docs/MAINTENANCE.md",
+      "change": "M",
+      "git_blob": "5881faf9976f69d43722dc3ecdb928408173ad5f"
+    },
+    {
+      "path": "docs/PLAYBOOK.md",
+      "change": "M",
+      "git_blob": "7e0d9d9b63dded40ceb90dd5b53e991d22c01e50"
+    },
+    {
+      "path": "docs/PROJECT-STATUS.md",
+      "change": "M",
+      "git_blob": "0d1467b80b2ffb04d52c137a99e66e90af569d49"
+    },
+    {
+      "path": "docs/RELEASE-STATUS.md",
+      "change": "M",
+      "git_blob": "c86629b778a73ec40989307deb21a793fc15a384"
+    },
+    {
+      "path": "docs/REMOTE-DELIVERY.md",
+      "change": "M",
+      "git_blob": "1026e88d1e8fd1dd2217bf4487e8a5646f7f2b18"
+    },
+    {
+      "path": "docs/ROADMAP-REVIEW.md",
+      "change": "M",
+      "git_blob": "96d6728eec3b8908b2ed97e7cc259637853daf5d"
+    },
+    {
+      "path": "docs/ROADMAP-V1.md",
+      "change": "M",
+      "git_blob": "37027db0d5d7683caec62c0c518a4b293c1d6e65"
+    },
+    {
+      "path": "docs/SAVIA-LATEST.md",
+      "change": "M",
+      "git_blob": "16ed29948cb16a149e88888b4aa95c1ee1fc0a82"
+    },
+    {
+      "path": "docs/SYNC-VERIFICATION.md",
+      "change": "M",
+      "git_blob": "6bf70f0a22b4e81069ffbd462eb4086567eb122c"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/README.md",
+      "change": "M",
+      "git_blob": "9b6696f7259dceeade8505909c722183bfe8d4d3"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/harness/grade.py",
+      "change": "A",
+      "git_blob": "6667bf252b2a56477a5b78b4072c0947e62e9854"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/harness/judge.py",
+      "change": "A",
+      "git_blob": "d56d2ae93b6cac6801f666877e8dba13b44fd677"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w01.json",
+      "change": "A",
+      "git_blob": "5bef074f9362ac56f10c77cc89deb57e304ccb66"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w02.json",
+      "change": "A",
+      "git_blob": "b6bc0c2c2e8e75048a642e77996e38f928956f4f"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w03.json",
+      "change": "A",
+      "git_blob": "7d3cbe963a69cf080d03165af2013fb6d16b8fb8"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w04.json",
+      "change": "A",
+      "git_blob": "6c16f3b66f0f09548055feac3aec18fb849abf97"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w05.json",
+      "change": "A",
+      "git_blob": "ac31a463de792cf3b7a25914b495485b9d512cb6"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w06.json",
+      "change": "A",
+      "git_blob": "76f7376adf4d4de3da4631b90eb6c56b3a1f88d6"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w07.json",
+      "change": "A",
+      "git_blob": "4e7194419ecc9f632019035013965b6d2daad75d"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w08.json",
+      "change": "A",
+      "git_blob": "9a1e451d0a21c57604406b4488657b2eeb4fea76"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w09.json",
+      "change": "A",
+      "git_blob": "3c7718df529416837a1ddeee151356895ca5fef8"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w10.json",
+      "change": "A",
+      "git_blob": "32a6eb8eb9a8a507938e499b644b14fae01e175b"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w11.json",
+      "change": "A",
+      "git_blob": "3bae0dc26044dfde2c2beb41aa6af22e314c8c87"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w12.json",
+      "change": "A",
+      "git_blob": "5c138cbc6a2fea3919af26debbe468d808cf8b01"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w13.json",
+      "change": "A",
+      "git_blob": "9e8595593f95425422f75e108f773d4684e86c8c"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w14.json",
+      "change": "A",
+      "git_blob": "8f6e8543eff18c55ce60fd64c33640be8d51e88d"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w15.json",
+      "change": "A",
+      "git_blob": "bf0caf77441875be3f40c589862d013d2618236a"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w16.json",
+      "change": "A",
+      "git_blob": "1e26c569e49579137a2892bc07a728179c5b7d12"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w17.json",
+      "change": "A",
+      "git_blob": "3a822d5e0a98ac59e3e645067a3d97a45e938bda"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/grades/w18.json",
+      "change": "A",
+      "git_blob": "d9556c80c9f6e70baca5547082b0a447f6fd1308"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/T1-labels.json",
+      "change": "A",
+      "git_blob": "b7a82c56580bf95b93a2bca9b8566eb637179952"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/T1-packet.md",
+      "change": "A",
+      "git_blob": "8393a9bdf57a7322c801f8a816e637cd6b104ec4"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/T1-verdict.json",
+      "change": "A",
+      "git_blob": "afadee32c172bd0d5323223d524450a329a0ec6a"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/T2-labels.json",
+      "change": "A",
+      "git_blob": "7072f92a8653ae021160cc30e8ffb14017190a18"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/T2-packet.md",
+      "change": "A",
+      "git_blob": "746e514781075860f440a93ed7222c1b3536be16"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/T2-verdict.json",
+      "change": "A",
+      "git_blob": "11243f12f7e54ef79e0e6df9f95459f3891565cd"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w01.diff",
+      "change": "A",
+      "git_blob": "c096e07781db35d99e24fc313b2a231765e61e86"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w02.diff",
+      "change": "A",
+      "git_blob": "fc0e2461238ecb04e42a4fc3cd43dc2f98cb2b58"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w03.diff",
+      "change": "A",
+      "git_blob": "93fa744486b962635d565dcc5290fcea5187308c"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w04.diff",
+      "change": "A",
+      "git_blob": "753445374e9187a84dfd913fe7c7f495bd39669e"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w05.diff",
+      "change": "A",
+      "git_blob": "5aeb3bae2e8712f41ab3df5013b8741a285e47ff"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w06.diff",
+      "change": "A",
+      "git_blob": "beb69621bc52f3081fbcb3901096ed48dd9cb97d"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w07.diff",
+      "change": "A",
+      "git_blob": "d0470cd000da68d7e451ceee55701d055b348cfe"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w08.diff",
+      "change": "A",
+      "git_blob": "ad76d44ad60794804351a4fb5657e7089f33315d"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w09.diff",
+      "change": "A",
+      "git_blob": "2aa454f8e1bc6c8571b2a053ce6a98d682061056"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w10.diff",
+      "change": "A",
+      "git_blob": "fc0bbdde14bd606917f8e77799b7f3b4456145b4"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w11.diff",
+      "change": "A",
+      "git_blob": "a63c61616f9cb0b459b191a55fafdd37022bc838"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w12.diff",
+      "change": "A",
+      "git_blob": "03af1e1da02b6b618f3afa7fa370dfbd6830fbb3"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w13.diff",
+      "change": "A",
+      "git_blob": "84b10a5e5105776b11e553524440bd5f6730237f"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w14.diff",
+      "change": "A",
+      "git_blob": "9198685a73531ac08205111ecb358a0a718895d0"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w15.diff",
+      "change": "A",
+      "git_blob": "331372908774ee69421d557f2acf48db1923ea59"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w16.diff",
+      "change": "A",
+      "git_blob": "a8176ac9ca82e54dc56dbec841086f8783153bc3"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w17.diff",
+      "change": "A",
+      "git_blob": "93f0d09ef32f58351f52b9a7e304f890c3888566"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/judge/w18.diff",
+      "change": "A",
+      "git_blob": "0f9229900064dd9c21254aa8fa6c5788520ccf4c"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/posthoc.json",
+      "change": "A",
+      "git_blob": "5fedc3270e63578559be52e1ade535fe3a131d1f"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/runs.jsonl",
+      "change": "A",
+      "git_blob": "5af2879725c9b2d4ccacea6fbf105a8e6c844d9e"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/scorecard.json",
+      "change": "A",
+      "git_blob": "4a9598a1b846241d2c27f3fe93017622c1697b55"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/results/transcripts.sha256",
+      "change": "A",
+      "git_blob": "fc4ddd507b853c367cb7829d9539a7d541db9f01"
+    },
+    {
+      "path": "docs/backend-v2.md",
+      "change": "M",
+      "git_blob": "32552754b8f21cec93a4997212f7e15580b211ca"
+    },
+    {
+      "path": "savia/tests/test_check_web_format.py",
+      "change": "A",
+      "git_blob": "1e2b9e7bd003f0247ea5ed63e449d7db6027d6ee"
+    },
+    {
+      "path": "savia/tools/check.py",
+      "change": "M",
+      "git_blob": "17d855d03602bccc3184f8ff122a369477fb03ac"
+    },
+    {
+      "path": "tests/maintenance-drill/README.md",
+      "change": "M",
+      "git_blob": "86fcab812696f1e903aa6faeca5782bbd0c724b0"
+    },
+    {
+      "path": "tests/test_agent_docs.py",
+      "change": "M",
+      "git_blob": "5ad7d7d44b12cec3804155a2125774d2b7dfdd7c"
+    },
+    {
+      "path": "tools/doctor.py",
+      "change": "M",
+      "git_blob": "f083b76012531ffd80b38159f7eca5594428ba0d"
+    }
+  ],
+  "meaning": "Recorded bytes, not product acceptance. See status and attached evidence."
+}

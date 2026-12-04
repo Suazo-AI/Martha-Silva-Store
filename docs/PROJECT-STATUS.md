@@ -9,6 +9,7 @@ Producción sigue NO-GO hasta cerrar las filas abiertas de ese programa.
 2026-11-30: `python run.py` levanta tienda, app del personal con datos inventados y etiquetas; ver [ejecución local](local-run-20261130/README.md).
 2026-12-01: SAVIA declara las reglas táctiles de mobile-native (hover, destello, zoom de iOS, 44px), medidas en Chromium; falta probar en una tablet real; ver [mobile-native](mobile-native-20261201/README.md).
 2026-12-04: AGENTS.md y AGENT-START.md bajan a la mitad; las reglas que CI ya cumple salen de la prosa y `tests/test_agent_docs.py` lo vigila; la ablación espera decisiones de Jason; ver [auditoría](agent-text-audit-20261204/README.md).
+2026-12-04: ablación corrida (18 ejecuciones, juez Opus 5.5 max): las medianas empatan en 17/20, así que AGENT-START.md y los enlaces de AGENTS.md se borran; `savia/tools/check.py` ahora falla, no salta, si falta Biome; ver [resultados](agent-text-audit-20261204/README.md#4-results-run-2026-12-04).
 
 ## Corte anterior: 2026-11-16
 

@@ -1,6 +1,6 @@
 # Mantenimiento por agente
 
-Empieza por [AGENT-START](AGENT-START.md), las instrucciones vigentes y el SHA asignado.
+Empieza por [AGENTS](../AGENTS.md), las instrucciones vigentes y el SHA asignado.
 Lee el [estado](PROJECT-STATUS.md) y verifica `git status --short` antes de editar.
 Trabaja en una rama con rutas asignadas y conserva cambios ajenos.
 Ejecuta `python tools/doctor.py --quick` para el diagnóstico inicial.

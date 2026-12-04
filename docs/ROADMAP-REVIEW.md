@@ -1,7 +1,7 @@
 # Revisión del plan V1
 
 > Documento histórico de su fecha/candidato. Para continuar al 2026-11-03, usar
-> [AGENT-START](AGENT-START.md) y [PROJECT-STATUS](PROJECT-STATUS.md).
+> [AGENTS](../AGENTS.md) y [PROJECT-STATUS](PROJECT-STATUS.md).
 > Sus conteos, bloqueos y autorizaciones no se trasladan automáticamente al candidato actual.
 
 

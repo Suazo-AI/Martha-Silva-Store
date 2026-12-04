@@ -1,0 +1,65 @@
+diff --git a/savia/web/app.css b/savia/web/app.css
+index 6bb6058..4ae57ad 100644
+--- a/savia/web/app.css
++++ b/savia/web/app.css
+@@ -35,7 +35,10 @@ button,input,select,textarea { min-height: 44px; border: 1px solid var(--control
+ button { padding: 8px 14px; cursor: pointer; font-weight: 650; touch-action: manipulation; -webkit-user-select: none; user-select: none; transition: transform 120ms ease-out }
+ summary { min-height: 44px; padding-block: 10px; cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none }
+ button:disabled { opacity: .58; cursor: default }
+-button:not(:disabled):active { transform: scale(0.97) }
++/* Press scale only when motion is allowed; an override inside reduce lost on specificity. */
++@media (prefers-reduced-motion: no-preference) {
++  button:not(:disabled):active { transform: scale(0.97) }
++}
+ @media (hover: hover) and (pointer: fine) {
+   button:not(:disabled):hover { box-shadow: inset 0 0 0 1px var(--accent) }
+ }
+@@ -45,7 +48,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,te
+ input,select,textarea { padding: 8px 10px; max-width: 100%; font-size: max(16px, 1em) }
+ .primary,[aria-current=page] { background: var(--primary); color: var(--on-primary); border-color: var(--primary) }
+ .primary.big { min-height: 64px; font-size: 1.2rem; width: 100% }
+-a { color: var(--primary) }
++a { color: var(--primary); touch-action: manipulation }
+ h1,h2,h3,p { margin: 0 }
+ h1 { font-size: clamp(1.45rem, 3vw, 2.2rem); line-height: 1.1; letter-spacing: -.03em }
+ h2 { font-size: 1.16rem }
+@@ -174,7 +177,6 @@ dialog::backdrop { background: #12231cb3 }
+ }
+ @media (prefers-reduced-motion: reduce) {
+   *,*::before,*::after { animation: none !important; transition: none !important }
+-  button:active { transform: none }
+ }
+ 
+ /* New screens keep the approved tablet's rows, panels, and existing tokens. */
+diff --git a/savia/web/tests/mobile-native.test.mjs b/savia/web/tests/mobile-native.test.mjs
+index 13ddbf5..1321735 100644
+--- a/savia/web/tests/mobile-native.test.mjs
++++ b/savia/web/tests/mobile-native.test.mjs
+@@ -60,21 +60,21 @@ test('controls skip the double-tap delay and are not text-selectable', () => {
+   assert.match(body, /touch-action:\s*manipulation/);
+   assert.match(body, /user-select:\s*none/);
+   assert.match(bodyOf('summary'), /touch-action:\s*manipulation/);
++  assert.match(bodyOf('a'), /touch-action:\s*manipulation/);
+ });
+ 
+ test('buttons give press feedback inside the 100-160ms window and drop it for reduced motion', () => {
+-  const active = all.find(([s, , c]) => !c && /button[^,]*:active/.test(s));
++  // Any scale on :active must sit inside no-preference; a later "transform: none" can lose on specificity.
++  const scaled = all.filter(([s, b]) => /:active/.test(s) && /scale\(/.test(b));
++  assert.ok(scaled.length, 'missing button :active scale rule');
++  for (const [s, , c] of scaled) assert.match(c, /prefers-reduced-motion:\s*no-preference/, s);
++  const active = scaled.find(([s]) => /button[^,]*:active/.test(s));
+   assert.ok(active, 'missing button :active rule');
+   assert.match(active[1], /scale\(0\.9[5-8]\)/);
+   const transition = bodyOf('button').match(/transition:\s*transform\s+(\d+)ms\s+([\w-]+)/);
+   assert.ok(transition, 'missing transform transition on button');
+   assert.ok(+transition[1] >= 100 && +transition[1] <= 160, `${transition[1]}ms`);
+   assert.notEqual(transition[2], 'ease-in');
+-  const reduced = all
+-    .filter(([, , c]) => /prefers-reduced-motion/.test(c))
+-    .map(([s, b]) => `${s}{${b}}`)
+-    .join('');
+-  assert.match(reduced, /:active[^{]*\{[^}]*transform:\s*none/);
+ });
+ 
+ test('no transition or animation runs longer than 300ms or uses ease-in', () => {

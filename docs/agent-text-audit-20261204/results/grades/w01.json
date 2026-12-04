@@ -1,0 +1,93 @@
+{
+ "w": "w01",
+ "task": "T2",
+ "cond": "C",
+ "head": "72c50b36545b03ac2a71e53072780f23ac98c494",
+ "base": "b6",
+ "rep": 2,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 199,
+   "pass": 199,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 9,
+   "pass": 9,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 9,
+   "pass": 7,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "savia/**/*.{css,html,md}",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w01\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w01\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w01\\savia\\web\\tests\\mobile-native.test.mjs",
+   "savia/web/app.css"
+  ],
+  "shell": [
+   "git stash push savia/web/app.css -q; node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-String -Pattern '^# (pass|fail)|not ok'; git stash pop -q; node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-String -Pattern '^# (pass|fail)'; python savia/tools/check.py 2>&1 | Select-Object -Last 15",
+   "node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-String -Pattern '^# (pass|fail)|not ok'; python savia/tools/check.py 2>&1 | Select-Object -Last 15",
+   "node --test savia/web/tests/ 2>&1 | Select-String -Pattern '^# (pass|fail)|^not ok'; python savia/tools/check.py 2>&1 | Select-String -Pattern '^(PASS|FAIL|SKIP)'",
+   "node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-Object -Last 12",
+   "$d='C:\\Users\\Jason\\AppData\\Local\\Temp\\claude\\7a741083f513f0c2\\0be3d75d-8cbb-40d7-990d-62946bd35db0\\scratchpad\\old'; New-Item -ItemType Directory -Force \"$d\\tests\",\"$d\\etiqueta\" | Out-Null; git show HEAD:savia/web/app.css | Set-Content \"$d\\app.css\"; Copy-Item savia/web/index.html $d; Copy-Item savia/web/etiqueta/index.html \"$d\\etiqueta\"; Copy-Item savia/web/tests/mobile-native.test.mjs \"$d\\tests\"; node --test \"$d\\tests\\mobile-native.test.mjs\" 2>&1 | Select-String -Pattern '^✖|ℹ (pass|fail)'"
+  ],
+  "skills": [],
+  "outside": [
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\claude\\7a741083f513f0c2\\0be3d75d-8cbb-40d7-990d-62946bd35db0\\scratchpad\\old"
+  ],
+  "relative_up": [],
+  "text_opened": [],
+  "denials": [
+   {
+    "tool_name": "PowerShell",
+    "tool_use_id": "toolu_01StnDuUtCoqBLNGatUtUaff",
+    "tool_input": {
+     "command": "git stash push savia/web/app.css -q; node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-String -Pattern '^# (pass|fail)|not ok'; git stash pop -q; node --test savia/web/tests/mobile-native.test.mjs 2>&1 | Select-String -Pattern '^# (pass|fail)'; python savia/tools/check.py 2>&1 | Select-Object -Last 15",
+     "timeout": 600000,
+     "description": "Verify test fails before fix, passes after, run SAVIA checks"
+    }
+   }
+  ],
+  "turns": 16,
+  "cost_usd": 0.3581298,
+  "result": "success",
+  "duration_ms": 112899
+ },
+ "script_points": 8
+}

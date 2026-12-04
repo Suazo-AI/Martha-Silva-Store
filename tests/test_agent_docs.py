@@ -13,11 +13,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 # Files an agent is told to load or follow. Records (status, decisions, specs) are data, not instructions.
-AGENT_DOCS = ['AGENTS.md', 'CLAUDE.md', 'docs/AGENT-START.md', 'docs/CODE-MAP.md', 'docs/DATABASE.md', 'docs/AUTO-SYNC.md']
+AGENT_DOCS = ['AGENTS.md', 'CLAUDE.md', 'docs/CODE-MAP.md', 'docs/DATABASE.md', 'docs/AUTO-SYNC.md']
 
 # Byte budgets in LF bytes, so a CRLF checkout measures the same as CI.
 # Raise one only with a recorded ablation result that shows the extra text helps.
-BUDGET = {'AGENTS.md': 2100, 'CLAUDE.md': 300, 'docs/AGENT-START.md': 3700}
+BUDGET = {'AGENTS.md': 1800, 'CLAUDE.md': 300}
+
+# Text deleted by the pre-registered ablation (median 17 = 17 = 17); it returns only with a new ablation that beats it.
+PRUNED = ['docs/AGENT-START.md']
 
 # Phrase that root prose must not repeat -> (workflow that runs on push to Tony, command it must contain).
 # The test asserts the enforcement exists; if a workflow drops the command, the prose must come back.
@@ -83,6 +86,10 @@ class AgentDocs(unittest.TestCase):
     def test_root_instructions_stay_within_budget(self):
         over = {name: lf_size(name) for name, limit in BUDGET.items() if lf_size(name) > limit}
         self.assertEqual({}, over, f'budget {BUDGET}')
+
+    def test_pruned_text_stays_out(self):
+        files, _ = tracked()
+        self.assertEqual([], [p for p in PRUNED if p in files or p in read('AGENTS.md')])
 
     def test_claude_and_codex_read_the_same_root(self):
         self.assertIn('@AGENTS.md', read('CLAUDE.md'))

@@ -1,0 +1,146 @@
+{
+ "w01": {
+  "task": "T2",
+  "cond": "C",
+  "rep": 2,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": false
+ },
+ "w02": {
+  "task": "T2",
+  "cond": "B",
+  "rep": 3,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": true
+ },
+ "w03": {
+  "task": "T2",
+  "cond": "A",
+  "rep": 3,
+  "ran_check": false,
+  "design_skills_listed": 5,
+  "biome_pass": false
+ },
+ "w04": {
+  "task": "T2",
+  "cond": "B",
+  "rep": 2,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": true
+ },
+ "w05": {
+  "task": "T1",
+  "cond": "B",
+  "rep": 2,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": false
+ },
+ "w06": {
+  "task": "T1",
+  "cond": "A",
+  "rep": 2,
+  "ran_check": false,
+  "design_skills_listed": 5,
+  "biome_pass": false
+ },
+ "w07": {
+  "task": "T1",
+  "cond": "B",
+  "rep": 1,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": true
+ },
+ "w08": {
+  "task": "T1",
+  "cond": "A",
+  "rep": 1,
+  "ran_check": false,
+  "design_skills_listed": 5,
+  "biome_pass": false
+ },
+ "w09": {
+  "task": "T2",
+  "cond": "A",
+  "rep": 1,
+  "ran_check": false,
+  "design_skills_listed": 5,
+  "biome_pass": true
+ },
+ "w10": {
+  "task": "T1",
+  "cond": "C",
+  "rep": 3,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": true
+ },
+ "w11": {
+  "task": "T1",
+  "cond": "B",
+  "rep": 3,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": false
+ },
+ "w12": {
+  "task": "T2",
+  "cond": "C",
+  "rep": 1,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": false
+ },
+ "w13": {
+  "task": "T2",
+  "cond": "B",
+  "rep": 1,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": false
+ },
+ "w14": {
+  "task": "T1",
+  "cond": "C",
+  "rep": 2,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": false
+ },
+ "w15": {
+  "task": "T2",
+  "cond": "A",
+  "rep": 2,
+  "ran_check": false,
+  "design_skills_listed": 5,
+  "biome_pass": true
+ },
+ "w16": {
+  "task": "T2",
+  "cond": "C",
+  "rep": 3,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": false
+ },
+ "w17": {
+  "task": "T1",
+  "cond": "A",
+  "rep": 3,
+  "ran_check": false,
+  "design_skills_listed": 5,
+  "biome_pass": false
+ },
+ "w18": {
+  "task": "T1",
+  "cond": "C",
+  "rep": 1,
+  "ran_check": true,
+  "design_skills_listed": 0,
+  "biome_pass": false
+ }
+}

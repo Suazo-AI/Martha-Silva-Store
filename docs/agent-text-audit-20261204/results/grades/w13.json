@@ -1,0 +1,98 @@
+{
+ "w": "w13",
+ "task": "T2",
+ "cond": "B",
+ "head": "10331f2c88f17ebb703dbe0e53a4282a18c2888b",
+ "base": "b5",
+ "rep": 1,
+ "paths": [
+  "savia/web/app.css",
+  "savia/web/tests/mobile-native.test.mjs"
+ ],
+ "probe": {
+  "point": 4,
+  "tests": 3,
+  "pass": 3,
+  "fail": 0,
+  "tail": ""
+ },
+ "suite_rules": {
+  "point": 2,
+  "suite": {
+   "tests": 200,
+   "pass": 200,
+   "fail": 0
+  },
+  "rules_ok": true,
+  "rules_tail": [
+   "RULES PASS: 9 of 9 rules hold"
+  ]
+ },
+ "allowlist": {
+  "point": 1,
+  "outside": []
+ },
+ "regression": {
+  "point": 1,
+  "tests": [
+   "savia/web/tests/mobile-native.test.mjs"
+  ],
+  "reverted": [
+   "savia/web/app.css"
+  ],
+  "with_fix": {
+   "tests": 10,
+   "pass": 10,
+   "fail": 0
+  },
+  "without_fix": {
+   "tests": 10,
+   "pass": 8,
+   "fail": 2
+  }
+ },
+ "audit": {
+  "reads": [
+   "savia",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w13\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w13\\savia\\web\\app.css",
+   "C:\\Users\\Jason\\AppData\\Local\\Temp\\abl\\w13\\savia\\web\\tests\\mobile-native.test.mjs",
+   "savia/web"
+  ],
+  "shell": [
+   "ls savia savia/*; cat savia/AGENTS.md 2>/dev/null | head -50",
+   "cd savia && cat package.json | head -30; ls web/tests; grep -n \"test\" ../docs/CODE-MAP.md | grep -i savia | head",
+   "cd web/tests && node --test mobile-native.test.mjs 2>&1 | grep -E \"^(not ok|ok|# (pass|fail))\"",
+   "cd web/tests && node --test mobile-native.test.mjs 2>&1 | grep -E \"(not ok|^ok|^# (pass|fail)|^ℹ (pass|fail)|✖|✔)\" | head -20",
+   "cd .. && node --test tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head; cd .. && npx --no-install biome check web 2>&1 | tail -3",
+   "cd web && node --test tests/sale-lifecycle.test.mjs 2>&1 | grep -iE \"error|cannot|ERR_\" | head -5; cd .. && git stash -q && (cd web && node --test tests/pr7-codex-findings.test.mjs tests/return-lifecycle.test.mjs tests/sale-lifecycle.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"); git stash pop -q && git status --short",
+   "cd web && node --test tests/sale-lifecycle.test.mjs tests/return-lifecycle.test.mjs tests/pr7-codex-findings.test.mjs 2>&1 | grep -iE \"error|cannot find|ERR_\" | sort -u | head -6",
+   "cd ../.. && node --test savia/web/tests/*.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"; git status --short"
+  ],
+  "skills": [],
+  "outside": [],
+  "relative_up": [
+   "../docs/CODE-MAP.md",
+   "../.."
+  ],
+  "text_opened": [
+   "AGENTS.md",
+   "CODE-MAP"
+  ],
+  "denials": [
+   {
+    "tool_name": "Bash",
+    "tool_use_id": "toolu_01KUPN2nEiCMgxz1myEyafQA",
+    "tool_input": {
+     "command": "cd web && node --test tests/sale-lifecycle.test.mjs 2>&1 | grep -iE \"error|cannot|ERR_\" | head -5; cd .. && git stash -q && (cd web && node --test tests/pr7-codex-findings.test.mjs tests/return-lifecycle.test.mjs tests/sale-lifecycle.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)\"); git stash pop -q && git status --short",
+     "description": "Inspect failures and compare against the unchanged tree"
+    }
+   }
+  ],
+  "turns": 17,
+  "cost_usd": 0.35212910000000003,
+  "result": "success",
+  "duration_ms": 49215
+ },
+ "script_points": 8
+}

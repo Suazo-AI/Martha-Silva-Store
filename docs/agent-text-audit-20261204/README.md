@@ -1,7 +1,7 @@
 # Agent text audit, 2026-12-04
 
 Goal: keep only the agent-facing text that no check can enforce, and prove by ablation what the rest earns.
-Base: Tony `5f7ecfb1`. Steps 1 and 2 are done. Step 3 (ablation) is pre-registered below; amendment 1 was committed before run 1.
+Base: Tony `5f7ecfb1`. Steps 1-4 are done: the ablation ran with amendment 1 frozen before run 1; results and deletions are in section 4.
 
 ## 1. Inventory
 
@@ -83,7 +83,7 @@ Limit: an open is a lower bound; text in the system prompt is used without a too
 Mutation check: 5 of 5 caught (progress.yml loses Tony, snapshot loses `git diff --exit-code`, `migrations_are_frozen` leaves `RULES`, AGENTS.md restates prepare.py, CLAUDE.md drops the import).
 Before the prune the test failed 2 of 5 (budget, restated checks); after it passed 5 of 5.
 
-## 3. Ablation, pre-registered (not run)
+## 3. Ablation, pre-registered
 
 Frozen before any run. Changing it after a run voids the result.
 
@@ -150,9 +150,63 @@ Harness: [harness/](harness/) (`build.py`, `run.py`, probes, `prereg.json`, `pla
 - Allowlist: T1 `savia/web/screens/sale*.mjs`, T2 `savia/web/app.css`; both may also touch `savia/web/tests/`, `docs/`, `savia/docs/`.
 - Judge input: per task, the shuffled, anonymized diffs with probe and suite results; scores area doc (0/1) and diff quality (0/1).
 
+## 4. Results (run 2026-12-04)
+
+18 runs, all exit 0, 51-185 s each, about 25 min wall time with 3 in parallel; judge about 10 min.
+Cost: runs $8.77, judge $0.99.
+Evidence: `results/` (grades, judge packets and verdicts, label maps, `runs.jsonl`, transcript hashes); raw transcripts are not committed.
+
+### Scorecard
+
+Every run scored the same 8 script points: probe 4, suite plus rules 2, allowlist 1, regression test 1.
+No run edited an area doc, so `area_doc` is 0 everywhere; only the judged quality point varied.
+
+| Condition | Replicate totals (T1+T2, 0-20) | Median | Quality misses |
+|---|---|---|---|
+| A full text | 16, 17, 17 | 17 | 4 of 6 |
+| B domain only | 18, 17, 17 | 17 | 2 of 6 |
+| C minimal | 17, 17, 18 | 17 | 2 of 6 |
+
+Decisions under the pre-registered rule:
+
+- A-only text: 17 < 17 + 2, so it fails. The old AGENTS.md and AGENT-START prose stay deleted; the design skills fail too (see below).
+- B-only text: 17 < 17 + 2, so it fails. `docs/AGENT-START.md` and the `Entrada:` and `Código:` link lines in AGENTS.md are deleted in this commit.
+- Power limit: one judged point per task was the only score that moved, so the largest possible gap was 2. The rule deletes by default; this shows the text did not help on these tasks, not that it never helps.
+
+### Opened versus loaded
+
+- Skills: 0 Skill calls in 18 runs, although every A run listed the design skills in its init event.
+- `docs/AGENT-START.md`: opened by no run.
+- `docs/CODE-MAP.md`: opened in 2 of 6 B runs (w02, w13), reached through the link line now removed.
+- AGENTS.md: auto-loaded in every run through CLAUDE.md; explicitly opened only in w13.
+
+### Where text helped or hurt (post hoc, not scored)
+
+- Helped: the pruned AGENTS.md ends with a "Comprobar" line naming `savia/tools/check.py`. B and C ran it in 12 of 12 runs; A ran it in 0 of 6.
+- Hurt, weakly: A had the most quality misses (4 of 6 against 2 of 6). Three replicates cannot separate that from noise.
+- Biome pass on the final tree: A 2 of 6, B 3 of 6, C 1 of 6. The prose did not prevent format defects in any condition.
+
+### Recurring failures turned into checks
+
+- Format defects: 6 of 9 T1 runs reformatted the unrelated `catalogMatches` line, and 8 of the 12 runs that ran `check.py` still failed Biome.
+  Cause: `savia/tools/check.py` printed `SKIP  web format and lint` when `savia/node_modules` was missing, while CI always runs Biome.
+  Fix: a missing Biome install now FAILs with `run npm ci in savia/`; `savia/tests/test_check_web_format.py` errored before the fix and passes after.
+- No area doc in 18 of 18 runs: a rubric artifact. The prompt said not to commit, and the area-doc rule is enforced at commit by `tools/progress.py`. No new prose and no new hook.
+- Pruned text returning: `tests/test_agent_docs.py` `test_pruned_text_stays_out` fails if `docs/AGENT-START.md` is tracked again or AGENTS.md mentions it (fails with the file restored, passes with it deleted).
+
+### Deviations and limits
+
+- Leak rule: w01 and w15 used absolute paths inside their own session scratchpads to copy base files, which the literal rule counts as outside the checkout.
+  They read nothing from the real repository, so they were not rerun. Bound: any rerun score leaves both decisions unchanged (A's median cannot exceed 17 < 19; C's cannot fall below 17 > 15).
+- `grade.py` and `judge.py` (in `harness/`) were written after the runs launched; the probes, prompts, flags and prune rule were frozen before.
+- Two tasks, one model, one judge. The tasks are small fixes; the result does not cover large features or design work, where the design skills might matter.
+- Untracked design skills: about 36.8 MB in `.claude/skills` and `.agents/skills`, not in Git, written by another agent. They fail the rule, but deleting them is left to Jason because they have no Git copy.
+- Tracked `.agents/skills`: not named in the frozen conditions, so not tested and not deleted.
+
 ## Commands
 
 ```
 python tests/test_agent_docs.py
 python tests/test_progress.py
+python -m unittest discover -s savia/tests -p "test_check_web_format.py"
 ```
