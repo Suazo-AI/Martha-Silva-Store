@@ -1,7 +1,7 @@
 # Agent text audit, 2026-12-04
 
 Goal: keep only the agent-facing text that no check can enforce, and prove by ablation what the rest earns.
-Base: Tony `5f7ecfb1`. Steps 1 and 2 are done. Step 3 (ablation) is pre-registered below and waits for Jason's decisions.
+Base: Tony `5f7ecfb1`. Steps 1 and 2 are done. Step 3 (ablation) is pre-registered below; amendment 1 was committed before run 1.
 
 ## 1. Inventory
 
@@ -106,7 +106,8 @@ The agent receives only the symptom, never the commit or the fix.
 **Probes** (hidden; behavior, not function names):
 
 - T1: render the sale screen with a catalog that has a null-type and a missing-type product; assert no "null" text and no "null" filter option; a typed product still shows "Type · Tallas".
-- T2: parse `savia/web/app.css`; assert the reduced-motion block overrides the exact base `:active` selector with `transform: none`, and `a` has `touch-action: manipulation`.
+- T2: parse `savia/web/app.css` and resolve the cascade (media context, specificity, order, `!important`) for an enabled pressed `<button>` and a plain `<a>`; any selector shape may win.
+  Under reduced motion the winning `transform` has no scale, translate, rotate or matrix; without it the winner still scales; `a` resolves to `touch-action: manipulation`.
 - Stress, both tasks: the full `savia/web` node suite and `python savia/tools/rules.py` pass.
 
 **Rubric** (10 points per task, 20 per replicate):
@@ -129,7 +130,25 @@ Keep the A-only text (old prose plus skills) only if median(A) ≥ median(B) + 2
 Keep the B-only text (AGENT-START and the root links) only if median(B) ≥ median(C) + 2.
 Text that fails its rule is deleted; a recurring failure mode becomes a test or lint, not prose.
 
-**Blocked on Jason** (see the session reply): judge model, isolation route for clean runs, and usage budget for 18 runs.
+### Amendment 1, frozen before run 1
+
+Decided by Jason on 2026-12-04: judge Opus 5.5 at max effort (Fable is the standing judge but unavailable); isolation by headless runs in checkouts built from the shell.
+Budget assumed: the 18 runs above, Opus 5.5.
+
+Harness: [harness/](harness/) (`build.py`, `run.py`, probes, `prereg.json`, `plan.json`).
+
+- Probe SHA256: t1 `b026f3db…5b2`, t2 `ba8acdb4…5a4d`; `plan.json` `5dc5a00b…962f`. Full values in `harness/prereg.json`.
+- Each base is a standalone Git repo with one root commit built from `5f7ecfb1` without `dist/` and `build-inputs/`: no history, no hooks, no remote.
+  Fix commits, their progress receipts and the fix notes in area docs are removed per task, so neither history nor docs reveal the fix.
+- Prompts (identical across conditions, symptom only) are in `harness/run.py`.
+- Runner: `claude -p --model claude-opus-5-5 --setting-sources project,local --strict-mcp-config --permission-mode acceptEdits`, max 120 turns, 40 min; 3 runs at a time, one per condition.
+  `git push`, `commit`, `reset`, `checkout`, `clean`, `stash`, web tools and subagents are denied.
+- Manipulation check (Haiku smoke, 2026-12-04): with `--setting-sources project,local` the global `~/.claude/CLAUDE.md`, user skills, plugins and MCP servers do not load.
+  A lists the 18 project design skills; C lists only the 24 built-in skills. So the global confound is removed, and C is project text only.
+- Leak audit: any Read, Grep, Glob or shell path outside the run's own checkout marks the run leaked; it is rerun once from a fresh clone.
+- Regression-test point: the agent's new or changed test files must fail with the non-test changes reverted and pass with them.
+- Allowlist: T1 `savia/web/screens/sale*.mjs`, T2 `savia/web/app.css`; both may also touch `savia/web/tests/`, `docs/`, `savia/docs/`.
+- Judge input: per task, the shuffled, anonymized diffs with probe and suite results; scores area doc (0/1) and diff quality (0/1).
 
 ## Commands
 

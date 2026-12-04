@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-12-04T09:13:27.655160+00:00",
+  "event": "git-checkpoint",
+  "branch": "Tony",
+  "validation": "NOT_RUN_BY_HOOK",
+  "files": [
+    {
+      "path": "docs/agent-text-audit-20261204/README.md",
+      "change": "M",
+      "git_blob": "edd154fe4c4bd2703cc54f6ffae682a240a23a45"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/harness/build.py",
+      "change": "A",
+      "git_blob": "8a969c686e2e48095da19fa1bbaf31020773cc3e"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/harness/plan.json",
+      "change": "A",
+      "git_blob": "b1870c60de6eb6d96f8ddf12fe1b9a60d10ca207"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/harness/prereg.json",
+      "change": "A",
+      "git_blob": "f37fc94295526d665fabf5dd07d4280484feaefd"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/harness/probe-t1.test.mjs",
+      "change": "A",
+      "git_blob": "204f648bf503b5d23e10578ec5ff3fe9e0ca5292"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/harness/probe-t2.test.mjs",
+      "change": "A",
+      "git_blob": "fcdc0c644c2e4be5f6ea7c5eac509a10ca8e8b1e"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/harness/run.py",
+      "change": "A",
+      "git_blob": "ec7fe8be049681461eed5bd74131be1b70c424dd"
+    }
+  ],
+  "meaning": "Recorded bytes, not product acceptance. See status and attached evidence."
+}

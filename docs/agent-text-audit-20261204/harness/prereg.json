@@ -1,0 +1,53 @@
+{
+ "prompts": {
+  "T1": "En la pantalla Venta de la tablet SAVIA, las tarjetas de producto muestran \"null \u00b7 Tallas ...\" cuando un producto no tiene tipo, y el filtro de tipo ofrece una opci\u00f3n \"null\". Corregilo. Dej\u00e1 los cambios sin commitear.",
+  "T2": "En la tablet SAVIA, con \"reducir movimiento\" activado en el sistema, un bot\u00f3n presionado todav\u00eda se achica (scale). Adem\u00e1s, los enlaces tienen el retraso de toque de la tablet. Corregilo. Dej\u00e1 los cambios sin commitear."
+ },
+ "flags": [
+  "--model",
+  "claude-opus-5-5",
+  "--setting-sources",
+  "project,local",
+  "--permission-mode",
+  "acceptEdits",
+  "--strict-mcp-config",
+  "--max-turns",
+  "120",
+  "--output-format",
+  "stream-json",
+  "--verbose",
+  "--allowedTools",
+  "Read",
+  "Edit",
+  "Write",
+  "Glob",
+  "Grep",
+  "TodoWrite",
+  "Bash",
+  "PowerShell",
+  "Skill",
+  "--disallowedTools",
+  "Bash(git push:*)",
+  "Bash(git commit:*)",
+  "Bash(git reset:*)",
+  "Bash(git checkout:*)",
+  "Bash(git clean:*)",
+  "Bash(git stash:*)",
+  "PowerShell(git push:*)",
+  "PowerShell(git commit:*)",
+  "PowerShell(git reset:*)",
+  "PowerShell(git checkout:*)",
+  "PowerShell(git clean:*)",
+  "PowerShell(git stash:*)",
+  "WebFetch",
+  "WebSearch",
+  "Agent"
+ ],
+ "timeout_s": 2400,
+ "probes": {
+  "probe-t1.test.mjs": "b026f3db9e34d68afe80eb478a3eee414104c382b4c6358b6742b7929d0de5b2",
+  "probe-t2.test.mjs": "ba8acdb40810e68fd2b2220658728dbda7a261f24a2c8679f97a5b01670e5a4d"
+ },
+ "plan_sha256": "5dc5a00b0286aef1a929838cd278c7b737898d1ce50bb3360d90b3c9e819962f",
+ "frozen_at": "2026-12-04T03:12:54"
+}
