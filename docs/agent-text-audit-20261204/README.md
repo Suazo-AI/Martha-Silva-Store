@@ -1,7 +1,7 @@
 # Agent text audit, 2026-12-04
 
 Goal: keep only the agent-facing text that no check can enforce, and prove by ablation what the rest earns.
-Base: Tony `5f7ecfb1`. Steps 1-4 are done: the ablation ran with amendment 1 frozen before run 1; results and deletions are in section 4.
+Base: Tony `5f7ecfb1`. Sections 1 and 2 and `inventory.json` describe the tree as of `bc1b1f55`, before `docs/AGENT-START.md` was deleted. Steps 1-4 are done: the ablation ran with amendment 1 frozen before run 1; results and deletions are in section 4.
 
 ## 1. Inventory
 
@@ -155,6 +155,8 @@ Harness: [harness/](harness/) (`build.py`, `run.py`, probes, `prereg.json`, `pla
 18 runs, all exit 0, 51-185 s each, about 25 min wall time with 3 in parallel; judge about 10 min.
 Cost: runs $8.77, judge $0.99.
 Evidence: `results/` (grades, judge packets and verdicts, label maps, `runs.jsonl`, transcript hashes); raw transcripts are not committed.
+`results/grades/*.json` keep each run's shell commands and read paths, so they are a partial transcript; `results/judge/*.diff` are the unscrubbed diffs.
+The eval checkouts were deleted after grading, so `grade.py` cannot be re-run; the raw transcripts stay outside the repository.
 
 ### Scorecard
 

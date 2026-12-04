@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-12-04T10:01:17.492609+00:00",
+  "event": "git-checkpoint",
+  "branch": "Tony",
+  "validation": "NOT_RUN_BY_HOOK",
+  "files": [
+    {
+      "path": "docs/agent-text-audit-20261204/README.md",
+      "change": "M",
+      "git_blob": "8854d918fc324200cc54167a896c2435da9aa570"
+    },
+    {
+      "path": "savia/tests/test_check_web_format.py",
+      "change": "M",
+      "git_blob": "7246f4a52788d8b1ad9146339e49be248e2ae799"
+    }
+  ],
+  "meaning": "Recorded bytes, not product acceptance. See status and attached evidence."
+}

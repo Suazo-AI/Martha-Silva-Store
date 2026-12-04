@@ -1,7 +1,7 @@
 """check.py must fail, not skip, when Biome is missing: CI always runs it, so a local skip hides a red build.
 
-Found by the 2026-12-04 agent-text ablation: 6 of 9 runs on one task broke web formatting, ran check.py,
-and saw "SKIP web format and lint" because the fresh checkout had no savia/node_modules.
+Found by the 2026-12-04 agent-text ablation: 6 of 9 runs on one task broke web formatting, and 8 of the 12 runs
+that ran check.py ended with Biome failing after "SKIP web format and lint", because fresh checkouts had no savia/node_modules.
 
   python -m unittest discover -s savia/tests -p "test_check_web_format.py"
 """
