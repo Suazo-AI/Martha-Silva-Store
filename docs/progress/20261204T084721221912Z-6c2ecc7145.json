@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-12-04T08:47:21.221912+00:00",
+  "event": "git-checkpoint",
+  "branch": "Tony",
+  "validation": "NOT_RUN_BY_HOOK",
+  "files": [
+    {
+      "path": ".github/workflows/progress.yml",
+      "change": "M",
+      "git_blob": "87333fbee86f2a11a09ea274dee06e67451baf6f"
+    },
+    {
+      "path": "AGENTS.md",
+      "change": "M",
+      "git_blob": "df6d375c979e89d8ebe405e8ae2ea23136a54eff"
+    },
+    {
+      "path": "docs/AGENT-START.md",
+      "change": "M",
+      "git_blob": "85ce20f57d561a9495580c26df802fedeeb70287"
+    },
+    {
+      "path": "docs/PROJECT-STATUS.md",
+      "change": "M",
+      "git_blob": "59c1929a946fefffde6eedbd79c88ed64bbe08e0"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/README.md",
+      "change": "A",
+      "git_blob": "1f14f1c883edb7931d6755651a1069acdbd5a94c"
+    },
+    {
+      "path": "docs/agent-text-audit-20261204/inventory.json",
+      "change": "A",
+      "git_blob": "56aa2d7bfeaf51de8ab23e02ea484de99e38e0f9"
+    },
+    {
+      "path": "tests/test_agent_docs.py",
+      "change": "A",
+      "git_blob": "4f92bc94d707f31f4ab2fbcb7d77e114c4cfdcff"
+    }
+  ],
+  "meaning": "Recorded bytes, not product acceptance. See status and attached evidence."
+}

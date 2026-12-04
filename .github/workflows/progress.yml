@@ -21,6 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tests/test_progress.py
+      - run: python tests/test_agent_docs.py
       - run: python tools/progress.py verify
       - name: Verify exported evidence hashes
         run: python tools/export_progress.py --verify

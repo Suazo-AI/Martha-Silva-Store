@@ -1,0 +1,3642 @@
+{
+ "head": "5f7ecfb1",
+ "summary": {
+  "1-auto-loaded": {
+   "files": 2,
+   "bytes": 4076
+  },
+  "2-linked-from-root": {
+   "files": 7,
+   "bytes": 108241
+  },
+  "3-skill-tracked": {
+   "files": 37,
+   "bytes": 441292
+  },
+  "3-skill-untracked": {
+   "files": 37,
+   "bytes": 36811304
+  },
+  "4-governance-approved": {
+   "files": 5,
+   "bytes": 93716
+  },
+  "4-reference": {
+   "files": 60,
+   "bytes": 405640
+  },
+  "5-dated-record": {
+   "files": 447,
+   "bytes": 3450586
+  }
+ },
+ "files": [
+  {
+   "path": "AGENTS.md",
+   "bytes": 3857,
+   "tier": "1-auto-loaded",
+   "tracked": true
+  },
+  {
+   "path": "CLAUDE.md",
+   "bytes": 219,
+   "tier": "1-auto-loaded",
+   "tracked": true
+  },
+  {
+   "path": "docs/PROJECT-STATUS.md",
+   "bytes": 42875,
+   "tier": "2-linked-from-root",
+   "tracked": true
+  },
+  {
+   "path": "docs/DECISIONS.md",
+   "bytes": 27627,
+   "tier": "2-linked-from-root",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/PLAN.md",
+   "bytes": 12925,
+   "tier": "2-linked-from-root",
+   "tracked": true
+  },
+  {
+   "path": "docs/AGENT-START.md",
+   "bytes": 6868,
+   "tier": "2-linked-from-root",
+   "tracked": true
+  },
+  {
+   "path": "docs/CODE-MAP.md",
+   "bytes": 6777,
+   "tier": "2-linked-from-root",
+   "tracked": true
+  },
+  {
+   "path": "docs/AUTO-SYNC.md",
+   "bytes": 6013,
+   "tier": "2-linked-from-root",
+   "tracked": true
+  },
+  {
+   "path": "docs/DATABASE.md",
+   "bytes": 5156,
+   "tier": "2-linked-from-root",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/validate-coverage-ledger.cjs",
+   "bytes": 33522,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/validate-findings.cjs",
+   "bytes": 28806,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/validate-coverage-ledger.test.cjs",
+   "bytes": 28483,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/validate-findings.test.cjs",
+   "bytes": 26384,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/technology-evaluation/SKILL.md",
+   "bytes": 23431,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/HUNTING.md",
+   "bytes": 22446,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/SKILL.md",
+   "bytes": 22026,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/VALIDATION-AND-REPORTING.md",
+   "bytes": 17843,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/RECONNAISSANCE.md",
+   "bytes": 15902,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/ATTACK-CLASSES.md",
+   "bytes": 15695,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/report-schema.json",
+   "bytes": 14494,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/workers-best-practices/references/runtime-patterns.md",
+   "bytes": 13872,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
+   "bytes": 12300,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/wrangler/SKILL.md",
+   "bytes": 11813,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/cf-cli/LICENSE",
+   "bytes": 11357,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/workers-best-practices/LICENSE",
+   "bytes": 11357,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/wrangler/LICENSE",
+   "bytes": 11357,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/AI-AND-LLM.md",
+   "bytes": 10617,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/MEMORY-SAFETY-AND-BINARY.md",
+   "bytes": 10513,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md",
+   "bytes": 8739,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/CLIENT-SIDE.md",
+   "bytes": 8594,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/CLOUD-AND-DEPLOYMENT.md",
+   "bytes": 8291,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+   "bytes": 7798,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md",
+   "bytes": 7483,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
+   "bytes": 7476,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/cf-cli/SKILL.md",
+   "bytes": 7341,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/technology-evaluation/files/RUN-PACKET.md",
+   "bytes": 7284,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md",
+   "bytes": 7258,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/workers-best-practices/references/configuration.md",
+   "bytes": 6722,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/workers-best-practices/SKILL.md",
+   "bytes": 6237,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/workers-best-practices/references/platform-apis.md",
+   "bytes": 3876,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/workers-best-practices/references/skill-feedback.md",
+   "bytes": 2823,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/wrangler/references/skill-feedback.md",
+   "bytes": 2781,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/cf-cli/references/skill-feedback.md",
+   "bytes": 2775,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/technology-evaluation/notes.md",
+   "bytes": 1681,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/security-audit/LICENSE",
+   "bytes": 1078,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/technology-evaluation/files/INDEX.md",
+   "bytes": 837,
+   "tier": "3-skill-tracked",
+   "tracked": true
+  },
+  {
+   "path": ".agents/skills/design-taste-frontend",
+   "bytes": 36241550,
+   "skill_md_bytes": 21389,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/emil-design-eng",
+   "bytes": 28941,
+   "skill_md_bytes": 28941,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/emil-design-eng",
+   "bytes": 28941,
+   "skill_md_bytes": 28941,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/choreograph",
+   "bytes": 26202,
+   "skill_md_bytes": 15836,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/choreograph",
+   "bytes": 26202,
+   "skill_md_bytes": 15836,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/break-ui",
+   "bytes": 23187,
+   "skill_md_bytes": 14837,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/break-ui",
+   "bytes": 23187,
+   "skill_md_bytes": 14837,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/apple-design",
+   "bytes": 23139,
+   "skill_md_bytes": 23139,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/apple-design",
+   "bytes": 23139,
+   "skill_md_bytes": 23139,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/animate",
+   "bytes": 20715,
+   "skill_md_bytes": 12331,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/animate",
+   "bytes": 20715,
+   "skill_md_bytes": 12331,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/improve-animations",
+   "bytes": 19944,
+   "skill_md_bytes": 8779,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/improve-animations",
+   "bytes": 19944,
+   "skill_md_bytes": 8779,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/review-animations",
+   "bytes": 18957,
+   "skill_md_bytes": 8422,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/review-animations",
+   "bytes": 18957,
+   "skill_md_bytes": 8422,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/mobile-native",
+   "bytes": 17218,
+   "skill_md_bytes": 17218,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/mobile-native",
+   "bytes": 17218,
+   "skill_md_bytes": 17218,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/prototype",
+   "bytes": 16101,
+   "skill_md_bytes": 8195,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/prototype",
+   "bytes": 16101,
+   "skill_md_bytes": 8195,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/animation-performance",
+   "bytes": 14224,
+   "skill_md_bytes": 14224,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/animation-performance",
+   "bytes": 14224,
+   "skill_md_bytes": 14224,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/animation-vocabulary",
+   "bytes": 13542,
+   "skill_md_bytes": 13542,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/animation-vocabulary",
+   "bytes": 13542,
+   "skill_md_bytes": 13542,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/ask-sonner",
+   "bytes": 12141,
+   "skill_md_bytes": 7414,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/ask-sonner",
+   "bytes": 12141,
+   "skill_md_bytes": 7414,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/remove-animations",
+   "bytes": 11721,
+   "skill_md_bytes": 11721,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/remove-animations",
+   "bytes": 11721,
+   "skill_md_bytes": 11721,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/find-animation-opportunities",
+   "bytes": 10023,
+   "skill_md_bytes": 10023,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/find-animation-opportunities",
+   "bytes": 10023,
+   "skill_md_bytes": 10023,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/gestures",
+   "bytes": 9582,
+   "skill_md_bytes": 9582,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/gestures",
+   "bytes": 9582,
+   "skill_md_bytes": 9582,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/learn-taste",
+   "bytes": 9408,
+   "skill_md_bytes": 9408,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/learn-taste",
+   "bytes": 9408,
+   "skill_md_bytes": 9408,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/ask-emil",
+   "bytes": 5020,
+   "skill_md_bytes": 5020,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/ask-emil",
+   "bytes": 5020,
+   "skill_md_bytes": 5020,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".claude/skills/pick-ui-library",
+   "bytes": 4812,
+   "skill_md_bytes": 4812,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": ".agents/skills/pick-ui-library",
+   "bytes": 4812,
+   "skill_md_bytes": 4812,
+   "tier": "3-skill-untracked",
+   "tracked": false
+  },
+  {
+   "path": "docs/public-software/LAUNCH-CHECKLIST.md",
+   "bytes": 30350,
+   "tier": "4-governance-approved",
+   "tracked": true
+  },
+  {
+   "path": "docs/public-software/SECURITY-RULES.md",
+   "bytes": 19335,
+   "tier": "4-governance-approved",
+   "tracked": true
+  },
+  {
+   "path": "docs/public-software/THREAT-MAP.md",
+   "bytes": 16405,
+   "tier": "4-governance-approved",
+   "tracked": true
+  },
+  {
+   "path": "docs/public-software/DATA-RULES.md",
+   "bytes": 14564,
+   "tier": "4-governance-approved",
+   "tracked": true
+  },
+  {
+   "path": "docs/public-software/LOGIN-RULES.md",
+   "bytes": 13062,
+   "tier": "4-governance-approved",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/adr/ADR-001-critica.md",
+   "bytes": 34722,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/deploy/AZURE.md",
+   "bytes": 28275,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/sync/P9-SPEC.md",
+   "bytes": 27950,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/deploy/GAPS-20261120.md",
+   "bytes": 19906,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "tests/golden-path/README.md",
+   "bytes": 19518,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/deploy/RUNBOOK.md",
+   "bytes": 15726,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/adr/ADR-001-arquitectura.md",
+   "bytes": 11990,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/usd-cash/README.md",
+   "bytes": 11565,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "docs/learning/README.md",
+   "bytes": 9964,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "tests/backend/README.md",
+   "bytes": 9668,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/deploy/CHECKLIST.md",
+   "bytes": 9537,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/MIGRATION-PLAN.md",
+   "bytes": 8816,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/usd-change/README.md",
+   "bytes": 8142,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/sync/REHEARSAL.md",
+   "bytes": 8092,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "contracts/README.md",
+   "bytes": 7354,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/cp4-f2-credit-transfer/README.md",
+   "bytes": 7300,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "docs/pipeline/README.md",
+   "bytes": 7265,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "dev/savia-harness/README.md",
+   "bytes": 6934,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "backend/src/Martha.Store.Api/Internal/Security/README.md",
+   "bytes": 6716,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "README.md",
+   "bytes": 6565,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "docs/adr/0001-backend-synthetic-foundation.md",
+   "bytes": 6110,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/sync/PROVISIONING.md",
+   "bytes": 5913,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/demo/README.md",
+   "bytes": 5864,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "dev/savia-staff-ui/README.md",
+   "bytes": 5762,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "backend/src/Martha.Store.Api/Internal/Directory/README.md",
+   "bytes": 5728,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "evidence/luxury/README.md",
+   "bytes": 5517,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "evidence/green-photo-borders/README.md",
+   "bytes": 5207,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "backend/src/Martha.Store.Api/Internal/Supply/README.md",
+   "bytes": 5188,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/cp0-sql-install/README.md",
+   "bytes": 5169,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "assets/social/luxury-intro/README.md",
+   "bytes": 5098,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "evidence/original-preview/README.md",
+   "bytes": 4799,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "build-inputs/README.md",
+   "bytes": 4792,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "dev/savia-demo-ui/README.md",
+   "bytes": 4734,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/BRANCH-ADOPTION-PLAN.md",
+   "bytes": 4438,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "evidence/cutufay-combined-release/evidence/INTEGRATOR-README.md",
+   "bytes": 4319,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "tests/README.md",
+   "bytes": 4277,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "tests/frontend-README.md",
+   "bytes": 4009,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "docs/integrations/README.md",
+   "bytes": 3799,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/formal/apartado/README.md",
+   "bytes": 3717,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "evidence/cutufay-combined-release/README.md",
+   "bytes": 3515,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/cp4-s1-sync-foundation/README.md",
+   "bytes": 3381,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "tests/desktop-gallery-README.md",
+   "bytes": 3361,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "tests/catalog-staging-README.md",
+   "bytes": 3184,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "originals/cloudflare/README.md",
+   "bytes": 2951,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/cp3-vertical-slice/README.md",
+   "bytes": 2872,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "dev/store-station/README.md",
+   "bytes": 2781,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "docs/bug-pipeline/README.md",
+   "bytes": 2350,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/deploy/store-pc/README.md",
+   "bytes": 2288,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "dev/savia-harness/playwright/README.md",
+   "bytes": 2229,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "tests/maintenance-drill/README.md",
+   "bytes": 2118,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/db/tests/README.md",
+   "bytes": 2039,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "backend/README.md",
+   "bytes": 1877,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "tests/catalog-migration-README.md",
+   "bytes": 1775,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "evidence/savia/20261030/README.md",
+   "bytes": 1705,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "research/rea/README.md",
+   "bytes": 1457,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/README.md",
+   "bytes": 1416,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/f12-express/README.md",
+   "bytes": 1339,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/README.md",
+   "bytes": 1266,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "assets/social/README.md",
+   "bytes": 943,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "savia/web/README.md",
+   "bytes": 348,
+   "tier": "4-reference",
+   "tracked": true
+  },
+  {
+   "path": "docs/program-20261111/critic-pre-impl.md",
+   "bytes": 52014,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/public-software/evidence/sec05-staff-input-audit.md",
+   "bytes": 42285,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/PROMPT.md",
+   "bytes": 40894,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/ORDER-PATH-SPEC.md",
+   "bytes": 38315,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/research/staff-metrics-20261114/RESEARCH.md",
+   "bytes": 35450,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/LOOP-LOG.md",
+   "bytes": 31253,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/README.md",
+   "bytes": 30210,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/implementation.md",
+   "bytes": 28767,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c9-recovery-20261103/PREPARATION.md",
+   "bytes": 26094,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c9-recovery-20261103/PROCEDURE.md",
+   "bytes": 24507,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/README.md",
+   "bytes": 23881,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-ui-20261105/gemini-critic-candidate.md",
+   "bytes": 23643,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/load-a10-20261121/README.md",
+   "bytes": 23451,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261106/completion-audit.md",
+   "bytes": 22190,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/design/DOLARES.md",
+   "bytes": 21774,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/gemini-critic-20261105.md",
+   "bytes": 19882,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/ROADMAP-V1.md",
+   "bytes": 19841,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/final-combined/astra-review.md",
+   "bytes": 19018,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/ci-followup/ci-9879d5c/README.md",
+   "bytes": 18560,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/PLAN.md",
+   "bytes": 18253,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261106/process-critic.md",
+   "bytes": 17359,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/admin-judge.md",
+   "bytes": 17273,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/MOBILE-APP-RESEARCH-20261031.md",
+   "bytes": 16993,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/session-csrf-20261107/README.md",
+   "bytes": 16813,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-exception-20261106/gemini-critic-candidate.md",
+   "bytes": 16770,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/runner-corrections/revision-2/astra-recheck.md",
+   "bytes": 16712,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/savia-audit.md",
+   "bytes": 16468,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-real-20261106/gemini-critic.md",
+   "bytes": 16446,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/ETIQUETA.md",
+   "bytes": 16323,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/PLAN.md",
+   "bytes": 16270,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/final-combined/lifecycle-correction/review/astra-recheck.md",
+   "bytes": 16136,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/UNTANGLE.md",
+   "bytes": 15857,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/C4-C7.md",
+   "bytes": 15768,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/pr6/README.md",
+   "bytes": 15331,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-ui-20261105/primary-review.md",
+   "bytes": 15240,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/synthetic-replacement-20261104/README.md",
+   "bytes": 15231,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/synthetic-replacement-20261104/research/migration/REPORT.md",
+   "bytes": 15204,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/GUION-RECONSTRUCCION-MARTHA.md",
+   "bytes": 15048,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261106/combined/gemini-critic.md",
+   "bytes": 15044,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/ui-worker/README.md",
+   "bytes": 14953,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/research/staff-metrics-20261114/DATA-AUDIT.md",
+   "bytes": 14921,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/astra-preimplementation.md",
+   "bytes": 14764,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/owner-recovery-20261107/runtime-20261110.md",
+   "bytes": 14638,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/PROMPT.md",
+   "bytes": 14550,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/cp1-proc-audit/worker-b.md",
+   "bytes": 14387,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/README.md",
+   "bytes": 14345,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/README.md",
+   "bytes": 14260,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/corrections/lookup/astra-recheck.md",
+   "bytes": 14114,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/API-PILOT.md",
+   "bytes": 14038,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/OPERACION.md",
+   "bytes": 13781,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/db/handoff-20261112/HANDOFF_FABLE.md",
+   "bytes": 13628,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/LEGAL-RESEARCH-20261123.md",
+   "bytes": 13513,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-ui-20261105/astra-judge-candidate.md",
+   "bytes": 13432,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/ci-followup/review/astra-integrated-review.md",
+   "bytes": 13372,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-ui-20261105/critic-access-blocked.md",
+   "bytes": 13361,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-judge.md",
+   "bytes": 13344,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/pr5/README.md",
+   "bytes": 13343,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/synthetic-replacement-20261104/research/ops/REPORT.md",
+   "bytes": 13055,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/owner-recovery-20261107/astra-design-review.md",
+   "bytes": 13009,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/judge.md",
+   "bytes": 12985,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/testing-20261103/README.md",
+   "bytes": 12809,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/README.md",
+   "bytes": 12580,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/day-zero-evidence/run2.md",
+   "bytes": 12329,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/cp1-proc-audit/worker-a.md",
+   "bytes": 12248,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/fix-pr2-denis-20261104/README.md",
+   "bytes": 12229,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261105/README.md",
+   "bytes": 12154,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261106/process-judge.md",
+   "bytes": 12087,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/delivery-20261031/README.md",
+   "bytes": 11860,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/astra-merge-route.md",
+   "bytes": 11797,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/independent-review-initial.md",
+   "bytes": 11752,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/DAY-ZERO.md",
+   "bytes": 11656,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/db/handoff-20261112/SAVIA_DB_GUIA_INSTALACION.md",
+   "bytes": 11550,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/independent-final-review.md",
+   "bytes": 11475,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-completion-20261116/README.md",
+   "bytes": 11430,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/PRIMARY-ACCEPTANCE.md",
+   "bytes": 11348,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-completion-20261116/sync-preimplementation.md",
+   "bytes": 11302,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/owner-recovery-20261107/primary-review/astra-implementation-review.md",
+   "bytes": 11235,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/p-legacy-20261104/CLASSIFICATION.md",
+   "bytes": 11131,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/BRANCH-REVIEW-STATUS-20261028.md",
+   "bytes": 11107,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/synthetic-replacement-20261104/research/fiscal/REPORT.md",
+   "bytes": 11089,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/runner-corrections/README.md",
+   "bytes": 10911,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/astra-runner-safety.md",
+   "bytes": 10886,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/ui-preparation/astra-contract-review.md",
+   "bytes": 10850,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/session-csrf-20261107/astra-preimplementation.md",
+   "bytes": 10806,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-real-20261106/astra-judge-preparation.md",
+   "bytes": 10779,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/storefront-evidence/PERFORMANCE.md",
+   "bytes": 10740,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-exception-20261106/PRIMARY-REVIEW.md",
+   "bytes": 10701,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/PRACTICAS-19-REPOS.md",
+   "bytes": 10698,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/runner-corrections/astra-recheck.md",
+   "bytes": 10602,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/corrections/astra-recheck.md",
+   "bytes": 10590,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-exception-20261106/REVIEW-RESOLUTION.md",
+   "bytes": 10506,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/astra-preimplementation.md",
+   "bytes": 10494,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/recovery-preparation/DELIVERY-20261110.md",
+   "bytes": 10408,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/ui-integration/astra-candidate-review.md",
+   "bytes": 10358,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/README.md",
+   "bytes": 10342,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/ui-review/astra-ui-review.md",
+   "bytes": 10277,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/technical-ready-review-20261104/independent-review.md",
+   "bytes": 10224,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/sql/astra-sql-review.md",
+   "bytes": 10161,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/pr2-review-20261103/independent-review.md",
+   "bytes": 10145,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/sql/fixture-revision/astra-recheck.md",
+   "bytes": 10110,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/README.md",
+   "bytes": 10039,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/STATUS.md",
+   "bytes": 10004,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-exception-20261106/astra-judge-candidate.md",
+   "bytes": 9974,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/owner-recovery-20261107/IMPLEMENTATION.md",
+   "bytes": 9928,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-followup-task.md",
+   "bytes": 9900,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/demo/README-api.md",
+   "bytes": 9777,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/webstore/ORDER-PATH.md",
+   "bytes": 9769,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/synthetic-replacement-20261104/admin-20261105/README.md",
+   "bytes": 9742,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/day-zero-evidence/run1.md",
+   "bytes": 9701,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/astra-final-preflight.md",
+   "bytes": 9682,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/independent-review.md",
+   "bytes": 9643,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261106/process-acceptance.md",
+   "bytes": 9631,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/public-software/evidence/scans-20261127/SUMMARY.md",
+   "bytes": 9590,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/independent-review-delta.md",
+   "bytes": 9575,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/astra-combined-review.md",
+   "bytes": 9379,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sql-parallel-20261107/security-correction/astra-judge.md",
+   "bytes": 9348,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/real-journey/astra-preparation-review.md",
+   "bytes": 9313,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sisfain-reference-20261105/README.md",
+   "bytes": 9307,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/real-journey/corrections/astra-recheck.md",
+   "bytes": 9230,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/OWNER-ROLES-VERIFICATION.md",
+   "bytes": 9196,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/session-csrf-20261107/astra-implementation-judge.md",
+   "bytes": 9108,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/paging-catalog-20261122/README.md",
+   "bytes": 9087,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/d4-azure-basic-20261123/README.md",
+   "bytes": 9049,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/owner-recovery-20261107/README.md",
+   "bytes": 8856,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/REFERENCES.md",
+   "bytes": 8852,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/ui-integration/README.md",
+   "bytes": 8691,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/day-zero-evidence/run3.md",
+   "bytes": 8596,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/delivery-20261031/PLAYBOOK.md",
+   "bytes": 8545,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/jury.md",
+   "bytes": 8538,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/e2e-azure/run-20261124.md",
+   "bytes": 8502,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/ci-followup/v029/astra-preimplementation.md",
+   "bytes": 8490,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/C5.md",
+   "bytes": 8484,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/performance-20261122/README.md",
+   "bytes": 8460,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/FINAL-CI-REVIEW.md",
+   "bytes": 8458,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/d4-sync-relay-20261123/README.md",
+   "bytes": 8455,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261106/process-response.md",
+   "bytes": 8406,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/real-journey/worker/README.md",
+   "bytes": 8383,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/independent-review-resolution.md",
+   "bytes": 8377,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sql-parallel-20261107/README.md",
+   "bytes": 8352,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/CLOUDFLARE-CD.md",
+   "bytes": 8307,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/recovery-preparation/astra-preimplementation.md",
+   "bytes": 8276,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/ui-integration/astra-corrections-review.md",
+   "bytes": 8275,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/mutations/judge.md",
+   "bytes": 8248,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/STOREFRONT-DEPLOY.md",
+   "bytes": 8232,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/STAFF-WORKFLOWS.md",
+   "bytes": 8170,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/backend-worker/README.md",
+   "bytes": 8160,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/golden/README.md",
+   "bytes": 8159,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/final-combined/lifecycle-correction/notice-visibility/review/astra-recheck.md",
+   "bytes": 8156,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c11-next-20261104/initial-review.md",
+   "bytes": 8118,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261106/combined/astra-portability-judge.md",
+   "bytes": 8099,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/REUSE-MAP.md",
+   "bytes": 8097,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/gallery-contracts-20261107/astra-judge-corrections.md",
+   "bytes": 7980,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P8-seo.md",
+   "bytes": 7942,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/astra-fingerprint-judge.md",
+   "bytes": 7889,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/README.md",
+   "bytes": 7853,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/RUNTIME.md",
+   "bytes": 7836,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "research/rea/FINDINGS.md",
+   "bytes": 7832,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/pipeline/PARALLEL-20261106.md",
+   "bytes": 7825,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-exception-20261106/worker/README.md",
+   "bytes": 7758,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/delivery-20261031/NEXT-INCREMENT.md",
+   "bytes": 7746,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-images/README.md",
+   "bytes": 7727,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/fixture-adaptation/README.md",
+   "bytes": 7674,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261106/combined/primary-review.md",
+   "bytes": 7672,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sql-parallel-20261107/security-correction/README.md",
+   "bytes": 7651,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261106/combined/README.md",
+   "bytes": 7640,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/cutufay-combined-release/INTEGRATION-AND-ROLLBACK.md",
+   "bytes": 7603,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/report.md",
+   "bytes": 7591,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/session-csrf-20261107/n8-correction/astra-recheck.md",
+   "bytes": 7580,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/PUBLICATION-RUNTIME.md",
+   "bytes": 7516,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-judge-task.md",
+   "bytes": 7512,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/program-20261111/PLAN.md",
+   "bytes": 7438,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/OWNER-BOOTSTRAP.md",
+   "bytes": 7424,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/delivery-20261031/TOOLKIT.md",
+   "bytes": 7420,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/PLAN.md",
+   "bytes": 7383,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/critic.md",
+   "bytes": 7312,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/STATE.md",
+   "bytes": 7310,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-ui-20261105/worker/README.md",
+   "bytes": 7248,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/ASSET-COMPLETENESS.md",
+   "bytes": 7212,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/pr2-review-20261103/README.md",
+   "bytes": 7197,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/owner-recovery-20261107/primary-review/f8-correction/astra-recheck.md",
+   "bytes": 7191,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-followup-review.md",
+   "bytes": 7181,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/README.md",
+   "bytes": 7178,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/partition-verifier/astra-judge-corrections.md",
+   "bytes": 7171,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/partition-verifier/astra-judge.md",
+   "bytes": 7140,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/LOCAL-CATALOG-REJECT-EVIDENCE.md",
+   "bytes": 7104,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c11-next-20261104/final-review.md",
+   "bytes": 7071,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/ci-41758450353/oracles.md",
+   "bytes": 7071,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/ci-41765611979/browser/oracles.md",
+   "bytes": 7071,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/multiarticle-20261104/c6-oracles.md",
+   "bytes": 7071,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c11-next-20261104/ci-53dd23b5/golden/savia-browser-path-41774928044-1/oracles.md",
+   "bytes": 7070,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/reconciliation-20261103/README.md",
+   "bytes": 7023,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P7-loader.md",
+   "bytes": 7012,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/recovery-preparation/IMPLEMENTATION.md",
+   "bytes": 6878,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/WEB.md",
+   "bytes": 6851,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/primary-review.md",
+   "bytes": 6827,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/ci-41757409404/oracles.md",
+   "bytes": 6802,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/BRANCH-CANDIDATE-20261027.md",
+   "bytes": 6712,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/primary-review.md",
+   "bytes": 6705,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-ui-20261105/PLAN.md",
+   "bytes": 6704,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/MAINTENANCE.md",
+   "bytes": 6697,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/corrections/README.md",
+   "bytes": 6690,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/PLAYBOOK.md",
+   "bytes": 6656,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/website-audit.md",
+   "bytes": 6639,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sql-ci-20261106/worker/README.md",
+   "bytes": 6621,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/CI-CD.md",
+   "bytes": 6587,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/browser-baseline/README.md",
+   "bytes": 6585,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P4-grid-footer-title.md",
+   "bytes": 6585,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c9-recovery-20261103/PREFLIGHT-RESULT.md",
+   "bytes": 6575,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/mutations/worker-README.md",
+   "bytes": 6574,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/failure-simulation-20261105/primary-review.md",
+   "bytes": 6571,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/real-journey/PREPARATION.md",
+   "bytes": 6538,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P6-transition.md",
+   "bytes": 6532,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/ACCEPTANCE.md",
+   "bytes": 6480,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/INTERNAL-RUNNER-TESTS-2026-10-25.md",
+   "bytes": 6447,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-real-20261106/README.md",
+   "bytes": 6439,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/worker-README.md",
+   "bytes": 6435,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P9-B3-micro.md",
+   "bytes": 6417,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/real-journey/LOCAL-RUNTIME-PLAN.md",
+   "bytes": 6416,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/rehearsal-20261121/README.md",
+   "bytes": 6416,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-ui-20261105/REVIEW-PACKET.md",
+   "bytes": 6415,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/multiarticle-20261104/README.md",
+   "bytes": 6408,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/independent-review-publication.md",
+   "bytes": 6399,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/OWNER-VERIFICATION.md",
+   "bytes": 6394,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/sql/fixture-revision/worker/README.md",
+   "bytes": 6388,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-027-next.md",
+   "bytes": 6351,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-real-20261106/primary-review.md",
+   "bytes": 6321,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/sql/README.md",
+   "bytes": 6295,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/ui-review/corrections/PLAN.md",
+   "bytes": 6293,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/STORE-PC-20261124.md",
+   "bytes": 6274,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/ui-preparation/PLAN.md",
+   "bytes": 6263,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261106/combined/ci-correction.md",
+   "bytes": 6199,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/CUESTIONARIO-MARTHA.md",
+   "bytes": 6195,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/ci-followup/README.md",
+   "bytes": 6184,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/sync-completion-20261122/README.md",
+   "bytes": 6177,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-integration/README.md",
+   "bytes": 6168,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/judge.md",
+   "bytes": 6148,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/cutufay-combined-release/evidence/SAFARI-IPHONE-ACCEPTANCE.md",
+   "bytes": 6144,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/baseline/DIAGNOSTIC.md",
+   "bytes": 6057,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P1-A1-A5.md",
+   "bytes": 6049,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/original-preview/FOCAL-QA-REPORT.md",
+   "bytes": 6018,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-028-next.md",
+   "bytes": 6010,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P10-B5-polish.md",
+   "bytes": 6005,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/PCG.md",
+   "bytes": 6005,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/critic.md",
+   "bytes": 5999,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/staff/README.md",
+   "bytes": 5996,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-exception-20261106/astra-judge-j1j2.md",
+   "bytes": 5981,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/UNBLOCKING.md",
+   "bytes": 5978,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "tests/golden-path/oracles.md",
+   "bytes": 5927,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/PRE-CI-REVIEW.md",
+   "bytes": 5925,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/crm-20261111/RESEARCH.md",
+   "bytes": 5912,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/ci-followup/command-disposal/astra-f1-recheck.md",
+   "bytes": 5907,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/delivery-20261031/VERIFICATION.md",
+   "bytes": 5896,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/sync-correctness-20261122/README.md",
+   "bytes": 5851,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/sale-preimplementation.md",
+   "bytes": 5846,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-exception-20261106/runtime-campaign/correction/README.md",
+   "bytes": 5838,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/owner-recovery-20261107/interactive-handoff-20261110.md",
+   "bytes": 5774,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c11-next-20261104/pre-ci-review-4f060265.md",
+   "bytes": 5711,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/RUNTIME-PREPARATION-REVIEW.md",
+   "bytes": 5693,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c11-next-20261104/README.md",
+   "bytes": 5560,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/gallery-contracts-20261107/primary-review.md",
+   "bytes": 5508,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/session-csrf-20261107/worker/README.md",
+   "bytes": 5467,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/delivery-20261031/SOURCES.md",
+   "bytes": 5458,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/ci-41765611979/REPORT.md",
+   "bytes": 5400,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/IMPLEMENTATION-BOUNDARY.md",
+   "bytes": 5374,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-return-review.md",
+   "bytes": 5353,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/money-and-speed-20261122/README.md",
+   "bytes": 5331,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c4-c5-review-20261104/README.md",
+   "bytes": 5330,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/PROMPT-AUTONOMO.md",
+   "bytes": 5320,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/INTEGRATION.md",
+   "bytes": 5292,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/judge/green-A-verdict.md",
+   "bytes": 5291,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/GATE.md",
+   "bytes": 5262,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/docker-resolution-20261107.md",
+   "bytes": 5242,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261105/cloudflare-skills/README.md",
+   "bytes": 5215,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/UPDATE-HISTORY.md",
+   "bytes": 5213,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c4-c5-review-20261104/judge/REVIEW.md",
+   "bytes": 5203,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/primary-baselines.md",
+   "bytes": 5196,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/storefront-evidence/TRANSCRIPT.md",
+   "bytes": 5186,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/sale/REPORT.md",
+   "bytes": 5138,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/gallery-contracts-20261107/astra-proof-corrections.md",
+   "bytes": 5082,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c3-n5-20261103/report.md",
+   "bytes": 5058,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/real-journey/corrections/README.md",
+   "bytes": 5057,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/SECURITY.md",
+   "bytes": 5041,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-followup/README.md",
+   "bytes": 5004,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/bug-pipeline/EVIDENCE.md",
+   "bytes": 4993,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/navigation/README.md",
+   "bytes": 4982,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/corrections/lookup/README.md",
+   "bytes": 4973,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/failure-simulation-20261105/critic.md",
+   "bytes": 4949,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/multiarticle-20261104/critic.md",
+   "bytes": 4949,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/primary-critic-review.md",
+   "bytes": 4921,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/session-csrf-20261107/n8-correction/README.md",
+   "bytes": 4885,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/research/staff-metrics-20261114/charts/README.md",
+   "bytes": 4879,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P3-A7-A8.md",
+   "bytes": 4874,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/PROGRESS-SYNC-VALIDATION.md",
+   "bytes": 4860,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/final-combined/browser/README.md",
+   "bytes": 4841,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/savia-internal/BACKEND-435-REPORT.md",
+   "bytes": 4817,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "dev/savia-demo-ui/evidence/cloud-savia-final-contract.md",
+   "bytes": 4757,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sisfain-reference-20261105/primary-review.md",
+   "bytes": 4749,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/session-csrf-20261107/client/README.md",
+   "bytes": 4738,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P5-black-pill.md",
+   "bytes": 4728,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/ACCEPTANCE.md",
+   "bytes": 4725,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-ux-20261116/demo/STATUS.md",
+   "bytes": 4722,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/NO-MISTAKES.md",
+   "bytes": 4720,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/legacy-browser-correction/README.md",
+   "bytes": 4686,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/RECONCILIATION.md",
+   "bytes": 4674,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/real-journey/GOLDEN-CASH-RUN-20261110.md",
+   "bytes": 4663,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/failure-simulation-20261105/jury.md",
+   "bytes": 4662,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/BACKEND-LOT1.md",
+   "bytes": 4656,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/order-path-20261122/README.md",
+   "bytes": 4615,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/synthetic-replacement-20261104/REVIEW.md",
+   "bytes": 4603,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/multiarticle-20261104/jury.md",
+   "bytes": 4583,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/LOCAL-CONTINUATION.md",
+   "bytes": 4567,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/cp4-sim-20261120/README.md",
+   "bytes": 4555,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/api-expiry-completion-20261103/report.md",
+   "bytes": 4534,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/original-preview/APP-QA.md",
+   "bytes": 4506,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/failure-simulation-20261105/README.md",
+   "bytes": 4505,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sql-parallel-20261107/security-correction/MINIMUM-RERUN.md",
+   "bytes": 4505,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/hardening-20261121/README.md",
+   "bytes": 4497,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/final-combined/lifecycle-correction/notice-visibility/README.md",
+   "bytes": 4494,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/mobile-native-20261201/README.md",
+   "bytes": 4448,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/e2e-azure/README.md",
+   "bytes": 4422,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/backend-v2.md",
+   "bytes": 4359,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/gallery-contracts-20261107/README.md",
+   "bytes": 4296,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/ci-followup/command-disposal/README.md",
+   "bytes": 4295,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/packets/P2-A6.md",
+   "bytes": 4280,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/public-software/evidence/sec18-whatif-20261127.md",
+   "bytes": 4265,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/DEMO.md",
+   "bytes": 4260,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-completion-20261116/publication/README.md",
+   "bytes": 4188,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/PUBLICATION.md",
+   "bytes": 4182,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sisfain-reference-20261105/critic.md",
+   "bytes": 4179,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/supply-real-20261106/correction-review.md",
+   "bytes": 4140,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/technical-ready-review-20261104/primary-review.md",
+   "bytes": 4128,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/final-combined/lifecycle-correction/README.md",
+   "bytes": 4097,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sprint-20261104/TONY-PR2-FIXES.md",
+   "bytes": 4085,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/backend-worker/migration/README.md",
+   "bytes": 4076,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sql-parallel-20261107/security/README.md",
+   "bytes": 4057,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/LEGAL-SOURCES.md",
+   "bytes": 4038,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sisfain-reference-20261105/jury.md",
+   "bytes": 4018,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261105/PREVIEW-COMPARISON.md",
+   "bytes": 4015,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-027-jury.md",
+   "bytes": 4002,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-completion-20261116/REPOSITORY-UPDATE.md",
+   "bytes": 3955,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/PROMPT.md",
+   "bytes": 3946,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/product-share/LIVE-SHARE-REPORT.md",
+   "bytes": 3915,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/CATALOG-REGRESSION-FIX.md",
+   "bytes": 3899,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-026-jury.md",
+   "bytes": 3862,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c9-recovery-20261103/PREFLIGHT-SCOPE.md",
+   "bytes": 3860,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/public-software/evidence/azure-readback-20261127.md",
+   "bytes": 3773,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261105/FRONTEND-CORRECTION.md",
+   "bytes": 3743,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hardening-20261106/combined/SELECTED-REFERENCE.md",
+   "bytes": 3743,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/current-head-20261104/reconciliation.md",
+   "bytes": 3728,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-exception-20261106/RUNTIME-CAMPAIGN.md",
+   "bytes": 3704,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/green-A/LIVE-REPORT.md",
+   "bytes": 3698,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/green-A/live/REPORT.md",
+   "bytes": 3698,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "DESIGN.md",
+   "bytes": 3677,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/current-head-20261104/report.md",
+   "bytes": 3674,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/partition-verifier/README.md",
+   "bytes": 3639,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/runner-corrections/revision-3/README.md",
+   "bytes": 3595,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/backend-integration/README.md",
+   "bytes": 3585,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/research/staff-metrics-20261114/README.md",
+   "bytes": 3576,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/agent-awareness-20261104/README.md",
+   "bytes": 3569,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-internal/FREE-HOSTING.md",
+   "bytes": 3546,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sql-parallel-20261107/business/README.md",
+   "bytes": 3542,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/ci-followup/migrator-worker/README.md",
+   "bytes": 3500,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/IMPORT.md",
+   "bytes": 3483,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/api-expiry-completion-20261103/completion.md",
+   "bytes": 3453,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/offline-A/README.md",
+   "bytes": 3405,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/hosting-quotes-20261111/README.md",
+   "bytes": 3297,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/architecture-20261111/README.md",
+   "bytes": 3290,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c11-next-20261104/pre-ci-review-19-tables.md",
+   "bytes": 3290,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/mutations/README.md",
+   "bytes": 3272,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/testing-20261103/SQL-TEST-SCOPE.md",
+   "bytes": 3260,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/bugs/BUG-001-002-concurrencia.md",
+   "bytes": 3248,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/runner-corrections/revision-2/README.md",
+   "bytes": 3243,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/ADOPTION.md",
+   "bytes": 3206,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/body401-checks.md",
+   "bytes": 3176,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c3-n5-20261103/README.md",
+   "bytes": 3147,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/savia-completion-20261116/ci-worker/README.md",
+   "bytes": 3139,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/admin-review-blocker.md",
+   "bytes": 3134,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/bugs/BUG-003-009-cp1a.md",
+   "bytes": 3132,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/SCANNER.md",
+   "bytes": 3126,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/api-expiry-handoff.md",
+   "bytes": 3050,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-029-review.md",
+   "bytes": 3042,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c8-ui-20261103/README.md",
+   "bytes": 3037,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-028-critic.md",
+   "bytes": 3035,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/README.md",
+   "bytes": 3018,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-027-critic.md",
+   "bytes": 3015,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/SOURCES.md",
+   "bytes": 2967,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/bugs/BUG-011-015-cp1b.md",
+   "bytes": 2963,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/ui-review/corrections/worker/README.md",
+   "bytes": 2944,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-026-critic.md",
+   "bytes": 2940,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/original-preview/REMOTE-QA-REPORT.md",
+   "bytes": 2939,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/partition-verifier/CORRECTIONS.md",
+   "bytes": 2916,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/evidence/gap-register-20261121/README.md",
+   "bytes": 2901,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/publication-validation/REPORT.md",
+   "bytes": 2837,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/SYNC-VERIFICATION.md",
+   "bytes": 2775,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c9-recovery-20261103/CERTIFICATE-INVESTIGATION-SCOPE.md",
+   "bytes": 2765,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/owner-recovery-20261107/primary-review/f8-correction/README.md",
+   "bytes": 2711,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/ci-followup/ci-9879d5c/pilot-journey.md",
+   "bytes": 2689,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-028-jury.md",
+   "bytes": 2676,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/web/API-NEEDS.md",
+   "bytes": 2662,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/completion-20261107/local-validation/runner-corrections/PRIMARY.md",
+   "bytes": 2643,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/ACCEPTANCE.md",
+   "bytes": 2581,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/sql/fixture-revision/PLAN.md",
+   "bytes": 2530,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/cutufay-combined-release/FINAL-SCOPE.md",
+   "bytes": 2490,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/cutufay-combined-release/evidence/TEST-RESULTS.md",
+   "bytes": 2486,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-run-20261130/README.md",
+   "bytes": 2333,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/SAVIA-LATEST.md",
+   "bytes": 2331,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/release-20261105/responsive-integration/publication-ci.md",
+   "bytes": 2325,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/gallery-contracts-20261107/ISSUE-4-UPDATE.md",
+   "bytes": 2323,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/sql-ci-20261106/README.md",
+   "bytes": 2317,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/branch-choice-20261107/README.md",
+   "bytes": 2227,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/multiarticle-20261104/jury-ci.md",
+   "bytes": 2221,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/production-20261122/public-api-azure/README.md",
+   "bytes": 2212,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/PR-BODY.md",
+   "bytes": 2165,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/cutufay-combined-release/evidence/judge-final-review.md",
+   "bytes": 2134,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-029-jury.md",
+   "bytes": 2106,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/gallery-contracts-20261107/primary/proof-corrections/README.md",
+   "bytes": 2085,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/cash-register-20261107/fixture-adaptation/primary-review.md",
+   "bytes": 2079,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/gallery-contracts-20261107/TECHNICAL-ACCEPTANCE.md",
+   "bytes": 2040,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/stock-decision-20261104/decision-029-critic.md",
+   "bytes": 1998,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/pilot/TRASLADOS-APARTADOS.md",
+   "bytes": 1957,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/uuid/README.md",
+   "bytes": 1941,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c7-closure-20261103/README.md",
+   "bytes": 1894,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/db/handoff-20261112/infra-original/README_DEV_DOCKER.md",
+   "bytes": 1865,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/QA.md",
+   "bytes": 1853,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/merge-readiness-20261116/corrections/returns/sql/RESULT.md",
+   "bytes": 1810,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/original-preview/MEDIA-QA.md",
+   "bytes": 1783,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/synthetic-replacement-20261104/admin-20261105/ACCEPTANCE.md",
+   "bytes": 1773,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/n5-browser-20261105/HASH-POLICY.md",
+   "bytes": 1748,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/delivery-20261111/PAQUETE-PRUEBA.md",
+   "bytes": 1714,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c11-next-20261104/ci-53dd23b5/golden/savia-golden-path-41774928044-1/oracles.md",
+   "bytes": 1708,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c6-e2e-20261103/ci-41765611979/smoke/oracles.md",
+   "bytes": 1708,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/multiarticle-20261104/c5-oracles.md",
+   "bytes": 1707,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/c3-n5-20261103/CLOSURE.md",
+   "bytes": 1696,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "tools/test-package/LEEME.md",
+   "bytes": 1641,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/gallery-contracts-20261107/controls/README.md",
+   "bytes": 1577,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/branch-choice-20261107/EXPLANATION.md",
+   "bytes": 1540,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "evidence/green-A/COMPARISON.md",
+   "bytes": 1533,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/ROADMAP-REVIEW.md",
+   "bytes": 1497,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "SAVIA-INTERNAL.md",
+   "bytes": 1333,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/docs/bugs/BUG-010-devolucion-otra-sucursal.md",
+   "bytes": 1330,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/REMOTE-DELIVERY.md",
+   "bytes": 1240,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/RELEASE-STATUS.md",
+   "bytes": 1236,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/db/handoff-20261112/EVIDENCE.md",
+   "bytes": 1206,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": ".github/pull_request_template.md",
+   "bytes": 1021,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/local-validation-20261106/supply-bom-20261107.md",
+   "bytes": 745,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "docs/storefront-loop-20261120/baseline-20261119/README.md",
+   "bytes": 500,
+   "tier": "5-dated-record",
+   "tracked": true
+  },
+  {
+   "path": "savia/db/handoff-20261112/infra-original/NOTA.md",
+   "bytes": 287,
+   "tier": "5-dated-record",
+   "tracked": true
+  }
+ ]
+}
